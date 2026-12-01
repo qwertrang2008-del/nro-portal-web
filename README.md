@@ -34,6 +34,14 @@ Chạy kiểm thử tự động:
 npm test
 ```
 
+### Đóng gói cho GitHub Pages (`docs/`)
+
+```bash
+npm run build:pages
+```
+
+Bản tĩnh trong thư mục `docs/` tự động chuyển sang dữ liệu JSON + `localStorage` để chạy mượt toàn bộ giao diện, đăng nhập thử (`chienbinh` / `123456`), Giftcode, BXH, mini-game WebGL và Chatbot ngay trên GitHub Pages.
+
 ## Cấu trúc dự án
 
 ```text

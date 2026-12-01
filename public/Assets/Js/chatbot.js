@@ -35,7 +35,7 @@
 
   var head = el('header', 'nro-chat-dau');
   var avatar = el('img');
-  avatar.src = '/images/logo.png';
+  avatar.src = window.NroEnv ? window.NroEnv.assetUrl('/images/logo.png') : '/images/logo.png';
   avatar.alt = '';
   avatar.width = 36;
   avatar.height = 36;
@@ -87,12 +87,11 @@
   var sending = false;
 
   async function callApi(payload) {
-    var res = await fetch('/api/chatbot', {
+    var data = await window.NroEnv.apiFetch('/api/chatbot', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
       body: JSON.stringify(payload)
     });
-    var data = await res.json();
     if (!data.success) {
       throw new Error(data.message || 'Trợ lý đang bận, bạn thử lại sau nhé.');
     }
@@ -328,7 +327,7 @@
       strongTitle.textContent = cfg.chatbot.title || strongTitle.textContent;
       subTitle.textContent = cfg.chatbot.subtitle || subTitle.textContent;
     }
-    if (cfg.brand && cfg.brand.logo) avatar.src = cfg.brand.logo;
+    if (cfg.brand && cfg.brand.logo) avatar.src = window.NroEnv ? window.NroEnv.assetUrl(cfg.brand.logo) : cfg.brand.logo;
     if (cfg.links && cfg.links.zalo) root.dataset.zalo = cfg.links.zalo;
   });
 

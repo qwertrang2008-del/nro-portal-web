@@ -1,0 +1,85 @@
+{
+  "brand": {
+    "name": "NRO Sky",
+    "shortName": "NRO Sky",
+    "tagline": "Khám phá vũ trụ Ngọc Rồng",
+    "description": "Tin tức, Giftcode, bảng xếp hạng và tải game NRO Sky cho Android, PC, iPhone, Java.",
+    "footerDesc": "NRO Sky — cùng bạn khám phá thế giới Ngọc Rồng Online.",
+    "footerQuote": "Chúc bạn có những giờ phút vui vẻ trong vũ trụ Ngọc Rồng.",
+    "copyright": "© 2026 NRO Sky",
+    "welcomeBanner": "📢 Chào mừng đến với máy chủ NRO Sky — Tặng Giftcode Tân Thủ cực khủng! 📢",
+    "ageNotice": "Dành cho người chơi trên 12 tuổi. Chơi quá 180 phút mỗi ngày có thể ảnh hưởng sức khỏe.",
+    "themeColor": "#155f86",
+    "logo": "/images/logo.png",
+    "favicon": "/images/favicon.png",
+    "heroImage": "/images/hero-banner.jpg"
+  },
+  "hero": {
+    "eyebrow": "Chào mừng chiến binh",
+    "titleLine1": "Hành trình mới",
+    "titleHighlight": "bắt đầu tại đây",
+    "subtitle": "Gia nhập vũ trụ NRO Sky, gặp gỡ bạn bè, săn boss và viết nên hành trình của riêng mình.",
+    "note": "Chơi vui, an toàn và bảo vệ thông tin tài khoản của bạn."
+  },
+  "links": {
+    "zalo": "https://zalo.me/g/nro-sky-community",
+    "discord": "https://discord.gg/nro-sky-demo",
+    "youtube": "https://www.youtube.com"
+  },
+  "downloads": [
+    {
+      "id": "android",
+      "name": "Android (.apk)",
+      "icon": "bi-android2",
+      "version": "v2.4.8",
+      "size": "68.4 MB",
+      "updatedAt": "28/11/2026",
+      "requirements": "Android 8.0 trở lên, RAM 2GB",
+      "notes": "Bản tối ưu FPS cao, tích hợp phím tắt kỹ năng và auto nhặt đồ cơ bản.",
+      "downloadUrl": "#download-android",
+      "fileName": "NRO-Sky-v2.4.8.apk"
+    },
+    {
+      "id": "windows",
+      "name": "Máy tính (PC)",
+      "icon": "bi-windows",
+      "version": "v2.4.8",
+      "size": "84.2 MB",
+      "updatedAt": "28/11/2026",
+      "requirements": "Windows 10/11 (64-bit), .NET Framework 4.8",
+      "notes": "Hỗ trợ đa cửa sổ, tùy chỉnh độ phân giải 1024x600 đến Full HD và phím tắt nhanh.",
+      "downloadUrl": "#download-windows",
+      "fileName": "NRO-Sky-PC-v2.4.8.zip"
+    },
+    {
+      "id": "java",
+      "name": "Java (.jar)",
+      "icon": "bi-phone",
+      "version": "v2.4.1",
+      "size": "4.8 MB",
+      "updatedAt": "20/11/2026",
+      "requirements": "J2ME / Giả lập MicroEmulator hoặc J2ME Loader",
+      "notes": "Phiên bản siêu nhẹ dành cho máy cấu hình thấp hoặc treo nick tiết kiệm RAM.",
+      "downloadUrl": "#download-java",
+      "fileName": "NRO-Sky-v2.4.1.jar"
+    },
+    {
+      "id": "iphone",
+      "name": "iPhone / iPad (.ipa)",
+      "icon": "bi-apple",
+      "version": "v2.4.8",
+      "size": "72.0 MB",
+      "updatedAt": "28/11/2026",
+      "requirements": "iOS 14 trở lên (cài qua chứng chỉ hoặc AltStore / Sideloadly)",
+      "notes": "Xem hướng dẫn chi tiết cài đặt chứng chỉ và bật Chế độ nhà phát triển ở trang iPhone.",
+      "downloadUrl": "/iphone",
+      "fileName": "NRO-Sky-v2.4.8.ipa"
+    }
+  ],
+  "chatbot": {
+    "title": "Trợ lý NRO Sky",
+    "subtitle": "Hỏi đáp nhanh về game",
+    "invite": "Bạn cần mình hỗ trợ gì không?",
+    "greeting": "Xin chào chiến binh! Mình là trợ lý NRO Sky. Bạn muốn hỏi về tải game, giftcode, săn boss hay tính năng máy chủ?"
+  }
+}

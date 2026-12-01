@@ -30,15 +30,16 @@
     }, 3200);
   }
 
+  function asset(p) {
+    return window.NroEnv ? window.NroEnv.assetUrl(p) : p;
+  }
+
+  function isStaticMode() {
+    return !!(window.NroEnv && window.NroEnv.isStatic);
+  }
+
   async function api(url, opts) {
-    var res = await fetch(url, Object.assign({
-      headers: { Accept: 'application/json' }
-    }, opts || {}));
-    var data = await res.json();
-    if (!res.ok) {
-      throw new Error(data.message || 'Có lỗi xảy ra (' + res.status + ').');
-    }
-    return data;
+    return window.NroEnv.apiFetch(url, opts);
   }
 
   function formatNumber(n) {
@@ -57,11 +58,11 @@
     var footerZalo = document.getElementById('footer-zalo-link');
 
     if (logoImg && cfg.brand.logo) {
-      logoImg.src = cfg.brand.logo;
+      logoImg.src = asset(cfg.brand.logo);
       logoImg.alt = cfg.brand.name;
     }
     if (footerLogoImg && cfg.brand.logo) {
-      footerLogoImg.src = cfg.brand.logo;
+      footerLogoImg.src = asset(cfg.brand.logo);
       footerLogoImg.alt = cfg.brand.name;
     }
     if (ageText) ageText.textContent = cfg.brand.ageNotice || ageText.textContent;
@@ -85,7 +86,7 @@
     accountBox.innerHTML =
       '<details class="account-menu">' +
         '<summary>' +
-          '<img src="' + escapeHtml(u.avatar) + '" alt="Avatar ' + escapeHtml(u.characterName) + '">' +
+          '<img src="' + escapeHtml(asset(u.avatar)) + '" alt="Avatar ' + escapeHtml(u.characterName) + '">' +
           '<span>' + escapeHtml(u.characterName) + '</span>' +
           '<i class="bi bi-chevron-down" aria-hidden="true"></i>' +
         '</summary>' +
@@ -107,15 +108,22 @@
         state.user = null;
         renderAccountHeader();
         showToast('Đã đăng xuất tài khoản.', 'success');
-        renderRoute(location.pathname + location.search);
+        renderRoute(currentRouteUrl());
       });
     }
   }
 
-  function updateActiveNav(pathname) {
+  function currentRouteUrl() {
+    if (isStaticMode()) {
+      return (location.hash && location.hash.slice(1)) || '/';
+    }
+    return location.pathname + location.search;
+  }
+
+  function updateActiveNav(pathname, fullRoute) {
     var navLinks = document.querySelectorAll('#site-navigation a');
     navLinks.forEach(function (a) {
-      var href = a.getAttribute('href');
+      var href = a.dataset.route || a.getAttribute('href');
       var active = href === pathname ||
         (href === '/forum' && (pathname === '/tin-tuc' || pathname.indexOf('/bai-viet/') === 0)) ||
         (href === '/users/feedback' && pathname === '/gop-y');
@@ -124,9 +132,8 @@
     });
 
     document.querySelectorAll('.quick-links a').forEach(function (a) {
-      var target = a.getAttribute('href');
-      var full = location.pathname + location.search;
-      a.classList.toggle('is-active', full === target || (pathname === '/choi-ngay' && target === '/choi-ngay'));
+      var target = a.dataset.route || a.getAttribute('href');
+      a.classList.toggle('is-active', fullRoute === target || (pathname === '/choi-ngay' && target === '/choi-ngay'));
     });
   }
 
@@ -134,7 +141,7 @@
     return (
       '<article class="article-card">' +
         '<a class="article-card-image" href="/bai-viet/' + escapeHtml(item.slug) + '" data-nav>' +
-          '<img src="' + escapeHtml(item.image) + '" alt="' + escapeHtml(item.title) + '" width="640" height="360" loading="lazy">' +
+          '<img src="' + escapeHtml(asset(item.image)) + '" alt="' + escapeHtml(item.title) + '" width="640" height="360" loading="lazy">' +
         '</a>' +
         '<div class="article-card-body">' +
           '<p class="article-card-meta">' +
@@ -163,7 +170,7 @@
 
     appRoot.innerHTML =
       '<section class="home-hero">' +
-        '<img class="home-hero-image" src="' + escapeHtml(cfg.brand.heroImage) + '" alt="Thế giới Ngọc Rồng Online" width="1280" height="720">' +
+        '<img class="home-hero-image" src="' + escapeHtml(asset(cfg.brand.heroImage)) + '" alt="Thế giới Ngọc Rồng Online" width="1280" height="720">' +
         '<div class="home-hero-shade"></div>' +
         '<div class="home-hero-content">' +
           '<span class="eyebrow"><i class="bi bi-stars" aria-hidden="true"></i> ' + escapeHtml(cfg.hero.eyebrow) + '</span>' +
@@ -228,8 +235,8 @@
       '<div class="box_list_chuyenmuc">' +
         '<h1 class="page-section-title">Tin tức & Sự kiện</h1>' +
         '<div class="forum-feature-links">' +
-          '<a href="/giftcode" data-nav><img src="/images/avatars/admin.svg" alt="" width="44" height="44"><span><strong>Giftcode</strong><small>Quà tặng miễn phí dành cho người chơi</small></span></a>' +
-          '<a href="/bang-xep-hang" data-nav><img src="/images/avatars/xayda.svg" alt="" width="44" height="44"><span><strong>Bảng Xếp Hạng</strong><small>Theo dõi thứ hạng máy chủ theo thời gian thực</small></span></a>' +
+          '<a href="/giftcode" data-nav><img src="' + escapeHtml(asset('/images/avatars/admin.svg')) + '" alt="" width="44" height="44"><span><strong>Giftcode</strong><small>Quà tặng miễn phí dành cho người chơi</small></span></a>' +
+          '<a href="/bang-xep-hang" data-nav><img src="' + escapeHtml(asset('/images/avatars/xayda.svg')) + '" alt="" width="44" height="44"><span><strong>Bảng Xếp Hạng</strong><small>Theo dõi thứ hạng máy chủ theo thời gian thực</small></span></a>' +
         '</div>' +
         '<p class="forum-welcome" role="note">' + escapeHtml(cfg.brand.welcomeBanner) + '</p>' +
         '<div class="filter-toolbar">' +
@@ -310,7 +317,7 @@
     function renderCommentItem(c) {
       return (
         '<div class="post-comment">' +
-          '<img class="post-comment-avatar" src="' + escapeHtml(c.avatar) + '" alt="">' +
+          '<img class="post-comment-avatar" src="' + escapeHtml(asset(c.avatar)) + '" alt="">' +
           '<div>' +
             '<div class="post-comment-header">' +
               '<span class="post-comment-author">' + escapeHtml(c.author) + '</span>' +
@@ -326,13 +333,13 @@
       '<div class="return-bar"><a href="' + backUrl + '" data-nav><i class="bi bi-arrow-left"></i> Quay lại</a></div>' +
       '<article class="about-article">' +
         '<header class="about-article-heading">' +
-          '<img class="about-article-author-avatar" src="' + escapeHtml(article.authorAvatar) + '" alt="">' +
+          '<img class="about-article-author-avatar" src="' + escapeHtml(asset(article.authorAvatar)) + '" alt="">' +
           '<div>' +
             '<p class="article-card-meta"><strong>' + escapeHtml(article.author) + '</strong> <span>' + escapeHtml(article.relativeTime) + ' &bull; ' + escapeHtml(article.dateDisplay) + '</span></p>' +
             '<h1>' + escapeHtml(article.title) + '</h1>' +
           '</div>' +
         '</header>' +
-        '<img class="article-cover" src="' + escapeHtml(article.image) + '" alt="' + escapeHtml(article.title) + '">' +
+        '<img class="article-cover" src="' + escapeHtml(asset(article.image)) + '" alt="' + escapeHtml(article.title) + '">' +
         '<div class="post-rich-content">' + article.contentHtml + '</div>' +
         '<section class="post-comments">' +
           '<h2>Bình luận (' + article.comments.length + ')</h2>' +
@@ -398,7 +405,7 @@
             return (
               '<article class="giftcode-post">' +
                 '<header class="giftcode-post-header">' +
-                  '<img class="giftcode-avatar" src="' + escapeHtml(g.authorAvatar) + '" alt="" width="44" height="44">' +
+                  '<img class="giftcode-avatar" src="' + escapeHtml(asset(g.authorAvatar)) + '" alt="" width="44" height="44">' +
                   '<div>' +
                     '<div class="giftcode-author">' + escapeHtml(g.author) + '</div>' +
                     '<div class="giftcode-meta">' + escapeHtml(g.timeAgo) + '</div>' +
@@ -415,7 +422,7 @@
                   '<p class="giftcode-desc">' + escapeHtml(g.description) + '</p>' +
                   '<div class="giftcode-item-list">' +
                     g.items.map(function (item) {
-                      return '<div class="giftcode-item"><img class="giftcode-item-icon" src="' + escapeHtml(item.icon) + '" alt=""><span>' + escapeHtml(item.name) + ' ' + escapeHtml(item.qty) + '</span></div>';
+                      return '<div class="giftcode-item"><img class="giftcode-item-icon" src="' + escapeHtml(asset(item.icon)) + '" alt=""><span>' + escapeHtml(item.name) + ' ' + escapeHtml(item.qty) + '</span></div>';
                     }).join('') +
                   '</div>' +
                 '</div>' +
@@ -485,12 +492,12 @@
                           return (
                             '<tr>' +
                               '<td class="ranking-position' + posClass + '">#' + row.rank + '</td>' +
-                              '<td class="ranking-avatar"><img src="' + escapeHtml(row.avatar) + '" alt="' + escapeHtml(row.name) + '"></td>' +
+                              '<td class="ranking-avatar"><img src="' + escapeHtml(asset(row.avatar)) + '" alt="' + escapeHtml(row.name) + '"></td>' +
                               '<td><span class="ranking-character-name">' + escapeHtml(row.name) + '</span><span class="ranking-character-planet">' + escapeHtml(row.planet) + '</span></td>' +
                               '<td class="ranking-score">' + escapeHtml(row.score) + '</td>' +
                               '<td class="ranking-reward-cell"><div class="ranking-reward-grid">' +
                                 row.rewards.map(function (rw) {
-                                  return '<span class="ranking-reward-item" title="' + escapeHtml(rw.name) + '"><img class="ranking-reward-icon" src="' + escapeHtml(rw.icon) + '" alt=""><span>' + escapeHtml(rw.qty) + '</span></span>';
+                                  return '<span class="ranking-reward-item" title="' + escapeHtml(rw.name) + '"><img class="ranking-reward-icon" src="' + escapeHtml(asset(rw.icon)) + '" alt=""><span>' + escapeHtml(rw.qty) + '</span></span>';
                                 }).join('') +
                               '</div></td>' +
                             '</tr>'
@@ -592,7 +599,7 @@
       appRoot.innerHTML =
         '<section class="auth-container" style="max-width:640px;">' +
           '<div style="display:flex;align-items:center;gap:14px;margin-bottom:14px;">' +
-            '<img src="' + escapeHtml(u.avatar) + '" alt="" width="56" height="56" style="border-radius:50%;border:2px solid var(--line);">' +
+            '<img src="' + escapeHtml(asset(u.avatar)) + '" alt="" width="56" height="56" style="border-radius:50%;border:2px solid var(--line);">' +
             '<div>' +
               '<span class="eyebrow">Hồ sơ chiến binh</span>' +
               '<h1 style="margin:2px 0 0;">' + escapeHtml(u.characterName) + '</h1>' +
@@ -743,7 +750,7 @@
           '<canvas id="game-canvas" width="960" height="540" tabindex="0"></canvas>' +
           '<div class="game-footer-bar">' +
             '<div style="display:flex;align-items:center;gap:10px;">' +
-              '<img src="' + escapeHtml(cfg.brand.favicon) + '" alt="" width="24" height="24">' +
+              '<img src="' + escapeHtml(asset(cfg.brand.favicon)) + '" alt="" width="24" height="24">' +
               '<strong>' + escapeHtml(cfg.brand.name) + ' WebGL Preview • Đảo Băng</strong>' +
             '</div>' +
             '<div style="display:flex;gap:8px;align-items:center;">' +
@@ -1072,7 +1079,7 @@
 
     var parsed = new URL(fullUrl, location.origin);
     var path = parsed.pathname.replace(/\/+$/, '') || '/';
-    updateActiveNav(path);
+    updateActiveNav(path, parsed.pathname + parsed.search);
 
     if (navMenu && navMenu.classList.contains('is-open')) {
       navMenu.classList.remove('is-open');
@@ -1101,11 +1108,20 @@
   }
 
   function navigateTo(url) {
-    if (location.pathname + location.search !== url) {
-      window.history.pushState({}, '', url);
+    if (isStaticMode()) {
+      var targetHash = '#' + url;
+      if (location.hash !== targetHash) {
+        location.hash = targetHash;
+      } else {
+        renderRoute(url);
+      }
+    } else {
+      if (location.pathname + location.search !== url) {
+        window.history.pushState({}, '', url);
+      }
+      renderRoute(url);
     }
     window.scrollTo({ top: 0, behavior: 'smooth' });
-    renderRoute(url);
   }
 
   document.addEventListener('click', function (e) {
@@ -1113,11 +1129,15 @@
     if (!link) return;
     if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
     e.preventDefault();
-    navigateTo(link.getAttribute('href'));
+    var target = link.dataset.route || link.getAttribute('href').replace(/^#/, '');
+    navigateTo(target);
   });
 
   window.addEventListener('popstate', function () {
-    renderRoute(location.pathname + location.search);
+    if (!isStaticMode()) renderRoute(currentRouteUrl());
+  });
+  window.addEventListener('hashchange', function () {
+    if (isStaticMode()) renderRoute(currentRouteUrl());
   });
 
   if (navToggle && navMenu) {
@@ -1130,11 +1150,20 @@
 
   async function boot() {
     try {
+      if (isStaticMode()) {
+        document.querySelectorAll('a[data-nav]').forEach(function (a) {
+          var raw = a.getAttribute('href');
+          if (raw && raw.charAt(0) === '/') {
+            a.dataset.route = raw;
+            a.setAttribute('href', '#' + raw);
+          }
+        });
+      }
       var results = await Promise.all([api('/api/config'), api('/api/auth/me')]);
       applyConfig(results[0]);
       state.user = results[1].user || null;
       renderAccountHeader();
-      await renderRoute(location.pathname + location.search);
+      await renderRoute(currentRouteUrl());
     } catch (err) {
       appRoot.innerHTML = '<div class="surface-card" style="padding:32px;text-align:center;"><h2>Không thể khởi tạo trang</h2><p>' + escapeHtml(err.message) + '</p></div>';
     }
