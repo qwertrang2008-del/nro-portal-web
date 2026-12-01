@@ -1,0 +1,98 @@
+[
+  {
+    "code": "tanthu",
+    "author": "Admin",
+    "authorAvatar": "/images/avatars/admin.svg",
+    "timeAgo": "2 tháng trước",
+    "description": "Gói quà khởi đầu dành cho tất cả tân thủ NRO Sky",
+    "items": [
+      { "name": "Cuồng nộ", "qty": "x999", "icon": "/images/items/cuong-no.svg" },
+      { "name": "Bổ huyết", "qty": "x999", "icon": "/images/items/bo-huyet.svg" },
+      { "name": "Bổ khí", "qty": "x999", "icon": "/images/items/bo-khi.svg" },
+      { "name": "Ẩn danh", "qty": "x999", "icon": "/images/items/an-danh.svg" },
+      { "name": "Giáp Xên bọ hung", "qty": "x999", "icon": "/images/items/giap-xen.svg" },
+      { "name": "Hộp quà Tân thủ", "qty": "x1", "icon": "/images/items/hop-qua.svg" }
+    ]
+  },
+  {
+    "code": "nangcap",
+    "author": "Admin",
+    "authorAvatar": "/images/avatars/admin.svg",
+    "timeAgo": "1 tháng trước",
+    "description": "Nguyên liệu đục lỗ và cường hóa trang bị Thiên Sứ",
+    "items": [
+      { "name": "Đá pháp sư", "qty": "x999", "icon": "/images/items/da-phap-su.svg" },
+      { "name": "Đá siêu hóa", "qty": "x999", "icon": "/images/items/da-sieu-hoa.svg" },
+      { "name": "Đá bảo vệ", "qty": "x999", "icon": "/images/items/da-bao-ve.svg" },
+      { "name": "Đá nâng cấp", "qty": "x999", "icon": "/images/items/da-nang-cap.svg" }
+    ]
+  },
+  {
+    "code": "saophale",
+    "author": "Admin",
+    "authorAvatar": "/images/avatars/admin.svg",
+    "timeAgo": "1 tháng trước",
+    "description": "Trọn bộ 7 loại Sao Pha Lê khảm trang bị",
+    "items": [
+      { "name": "Sao pha lê đỏ", "qty": "x999", "icon": "/images/items/sao-pha-le-do.svg" },
+      { "name": "Sao pha lê lam", "qty": "x999", "icon": "/images/items/sao-pha-le-lam.svg" },
+      { "name": "Sao pha lê hồng", "qty": "x999", "icon": "/images/items/sao-pha-le-hong.svg" },
+      { "name": "Sao pha lê tím", "qty": "x999", "icon": "/images/items/sao-pha-le-tim.svg" },
+      { "name": "Sao pha lê cam", "qty": "x999", "icon": "/images/items/sao-pha-le-cam.svg" },
+      { "name": "Sao pha lê vàng", "qty": "x999", "icon": "/images/items/sao-pha-le-vang.svg" },
+      { "name": "Sao pha lê lục", "qty": "x999", "icon": "/images/items/sao-pha-le-luc.svg" }
+    ]
+  },
+  {
+    "code": "bongocrong",
+    "author": "Admin",
+    "authorAvatar": "/images/avatars/admin.svg",
+    "timeAgo": "3 tuần trước",
+    "description": "Trọn bộ Ngọc Rồng 1 sao đến 7 sao ước rồng thần",
+    "items": [
+      { "name": "Ngọc Rồng 1 sao", "qty": "x999", "icon": "/images/items/nr-1s.svg" },
+      { "name": "Ngọc Rồng 2 sao", "qty": "x999", "icon": "/images/items/nr-2s.svg" },
+      { "name": "Ngọc Rồng 3 sao", "qty": "x999", "icon": "/images/items/nr-3s.svg" },
+      { "name": "Ngọc Rồng 4 sao", "qty": "x999", "icon": "/images/items/nr-4s.svg" },
+      { "name": "Ngọc Rồng 5 sao", "qty": "x999", "icon": "/images/items/nr-5s.svg" },
+      { "name": "Ngọc Rồng 6 sao", "qty": "x999", "icon": "/images/items/nr-6s.svg" },
+      { "name": "Ngọc Rồng 7 sao", "qty": "x999", "icon": "/images/items/nr-7s.svg" }
+    ]
+  },
+  {
+    "code": "manhthiensu",
+    "author": "Admin",
+    "authorAvatar": "/images/avatars/admin.svg",
+    "timeAgo": "2 tuần trước",
+    "description": "Mảnh chế tạo trang bị Thiên Sứ cao cấp",
+    "items": [
+      { "name": "Mảnh áo", "qty": "x4,999", "icon": "/images/items/manh-trang-bi.svg" },
+      { "name": "Mảnh quần", "qty": "x4,999", "icon": "/images/items/manh-trang-bi.svg" },
+      { "name": "Mảnh giầy", "qty": "x4,999", "icon": "/images/items/manh-trang-bi.svg" },
+      { "name": "Mảnh nhẫn", "qty": "x4,999", "icon": "/images/items/manh-trang-bi.svg" },
+      { "name": "Mảnh găng tay", "qty": "x4,999", "icon": "/images/items/manh-trang-bi.svg" }
+    ]
+  },
+  {
+    "code": "bongtai",
+    "author": "Admin",
+    "authorAvatar": "/images/avatars/admin.svg",
+    "timeAgo": "2 tuần trước",
+    "description": "Hỗ trợ nâng cấp Bông tai Porata cấp 2, 3 và 4",
+    "items": [
+      { "name": "Bông tai Porata", "qty": "x1", "icon": "/images/items/bong-tai.svg" },
+      { "name": "Mảnh hồn bông tai", "qty": "x19,999", "icon": "/images/items/da-phap-su.svg" },
+      { "name": "Đá xanh lam", "qty": "x999", "icon": "/images/items/da-bao-ve.svg" }
+    ]
+  },
+  {
+    "code": "thoivang",
+    "author": "Admin",
+    "authorAvatar": "/images/avatars/admin.svg",
+    "timeAgo": "5 ngày trước",
+    "description": "Tặng ngay Thỏi vàng giao dịch thoải mái tại Đảo Kamê",
+    "items": [
+      { "name": "Thỏi vàng", "qty": "x199,999", "icon": "/images/items/thoi-vang.svg" }
+    ]
+  }
+]

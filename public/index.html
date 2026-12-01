@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NRO Sky — Khám phá vũ trụ Ngọc Rồng</title>
+  <meta name="description" content="Tin tức, Giftcode, bảng xếp hạng và tải game NRO Sky cho Android, PC, iPhone, Java.">
+  <meta name="theme-color" content="#155f86">
+  <link rel="icon" type="image/png" href="/images/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.10.5/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="/Assets/Css/style.css">
+  <link rel="stylesheet" href="/Assets/Css/chatbot.css">
+</head>
+<body class="nro-sky-theme modern-site">
+  <a class="skip-link" href="#main-content">Bỏ qua điều hướng</a>
+  <div class="site-shell">
+    <div class="age-notice">
+      <span class="age-badge">12+</span>
+      <span id="age-notice-text">Dành cho người chơi trên 12 tuổi. Chơi quá 180 phút mỗi ngày có thể ảnh hưởng sức khỏe.</span>
+    </div>
+
+    <header class="site-header">
+      <div class="site-header-main">
+        <a class="site-brand" href="/" data-nav aria-label="NRO Sky - Trang chủ">
+          <img id="brand-logo-img" src="/images/logo.png" alt="NRO Sky" width="145" height="58">
+        </a>
+        <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="site-navigation" aria-label="Mở menu điều hướng">
+          <i class="bi bi-list" aria-hidden="true"></i>
+        </button>
+        <nav class="site-navigation" id="site-navigation" aria-label="Điều hướng chính">
+          <a href="/" data-nav>Trang chủ</a>
+          <a href="/forum" data-nav>Tin tức</a>
+          <a href="/giftcode" data-nav>Giftcode</a>
+          <a href="/bang-xep-hang" data-nav>Bảng xếp hạng</a>
+          <a href="/gioi-thieu" data-nav>Giới thiệu</a>
+          <a href="/users/feedback" data-nav>Góp ý</a>
+        </nav>
+        <div class="site-account" id="site-account">
+          <a class="button button-outline account-login" href="/dang-nhap" data-nav>
+            <i class="bi bi-person" aria-hidden="true"></i> Đăng nhập
+          </a>
+        </div>
+      </div>
+
+      <div class="quick-links" aria-label="Tải và chơi game">
+        <a class="quick-play" href="/choi-ngay" data-nav><i class="bi bi-controller" aria-hidden="true"></i> Chơi ngay</a>
+        <a href="/tai-game?platform=android" data-nav><i class="bi bi-android2" aria-hidden="true"></i> Android</a>
+        <a href="/tai-game?platform=windows" data-nav><i class="bi bi-windows" aria-hidden="true"></i> Máy tính</a>
+        <a href="/tai-game?platform=java" data-nav><i class="bi bi-phone" aria-hidden="true"></i> Java</a>
+        <a href="/iphone" data-nav><i class="bi bi-apple" aria-hidden="true"></i> iPhone</a>
+        <a href="/vps" data-nav><i class="bi bi-pc-display" aria-hidden="true"></i> VPS Game</a>
+      </div>
+    </header>
+
+    <main class="site-main" id="main-content">
+      <div class="site-page" id="app-root">
+        <div class="loading-shell" role="status">Đang tải dữ liệu vũ trụ Ngọc Rồng...</div>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-grid">
+        <section>
+          <a class="footer-brand" href="/" data-nav>
+            <img id="footer-logo-img" src="/images/logo.png" alt="NRO Sky" width="130" height="48" loading="lazy">
+          </a>
+          <p id="footer-desc">NRO Sky — cùng bạn khám phá thế giới Ngọc Rồng Online.</p>
+        </section>
+        <section>
+          <h2>Khám phá</h2>
+          <a href="/forum" data-nav>Tin tức và sự kiện</a>
+          <a href="/giftcode" data-nav>Giftcode</a>
+          <a href="/bang-xep-hang" data-nav>Bảng xếp hạng</a>
+          <a href="/gioi-thieu" data-nav>Giới thiệu</a>
+        </section>
+        <section>
+          <h2>Hỗ trợ</h2>
+          <a href="/users/feedback" data-nav>Gửi góp ý</a>
+          <a href="/vps" data-nav>VPS Game</a>
+          <a id="footer-zalo-link" href="https://zalo.me/g/nro-sky-community" target="_blank" rel="noopener noreferrer">Cộng đồng Zalo</a>
+          <a href="/dang-nhap" data-nav>Tài khoản</a>
+        </section>
+      </div>
+      <div class="footer-bottom">
+        <span id="footer-copyright">© 2026 NRO Sky</span>
+        <span id="footer-quote">Chúc bạn có những giờ phút vui vẻ trong vũ trụ Ngọc Rồng.</span>
+      </div>
+    </footer>
+  </div>
+
+  <div id="toast-container" class="toast-container" aria-live="polite" aria-atomic="true"></div>
+  <div id="nro-chatbot" data-zalo="https://zalo.me/g/nro-sky-community" data-moi="Bạn cần mình hỗ trợ gì không?" hidden></div>
+
+  <script src="/Assets/Js/app.js" defer></script>
+  <script src="/Assets/Js/chatbot.js" defer></script>
+</body>
+</html>

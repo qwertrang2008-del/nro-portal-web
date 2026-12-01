@@ -1,0 +1,180 @@
+[
+  {
+    "id": "top-tri-an",
+    "title": "TOP TRI ÂN SỰ KIỆN",
+    "note": "Kết quả cập nhật liên tục đến 23h59 ngày 02/12/2026.",
+    "scoreLabel": "Số điểm",
+    "scoreShort": "Điểm",
+    "entries": [
+      {
+        "rank": 1,
+        "name": "pem500m",
+        "planet": "Namếc",
+        "avatar": "/images/avatars/namec.svg",
+        "score": "2,285",
+        "cols": 4,
+        "rewards": [
+          { "name": "Giáp tập luyện cấp 5", "qty": "x1", "icon": "/images/items/giap-tap-luyen.svg" },
+          { "name": "Cuồng nộ", "qty": "x199", "icon": "/images/items/cuong-no.svg" },
+          { "name": "Bổ khí", "qty": "x199", "icon": "/images/items/bo-khi.svg" },
+          { "name": "Bổ huyết", "qty": "x199", "icon": "/images/items/bo-huyet.svg" },
+          { "name": "Giáp Xên", "qty": "x199", "icon": "/images/items/giap-xen.svg" },
+          { "name": "Ẩn danh", "qty": "x199", "icon": "/images/items/an-danh.svg" },
+          { "name": "Bông tai Porata", "qty": "x1", "icon": "/images/items/bong-tai.svg" },
+          { "name": "Thỏi vàng", "qty": "x50,000", "icon": "/images/items/thoi-vang.svg" }
+        ]
+      },
+      {
+        "rank": 2,
+        "name": "bayker",
+        "planet": "Trái Đất",
+        "avatar": "/images/avatars/traidat.svg",
+        "score": "2,277",
+        "cols": 4,
+        "rewards": [
+          { "name": "Cuồng nộ", "qty": "x199", "icon": "/images/items/cuong-no.svg" },
+          { "name": "Bổ khí", "qty": "x199", "icon": "/images/items/bo-khi.svg" },
+          { "name": "Bổ huyết", "qty": "x199", "icon": "/images/items/bo-huyet.svg" },
+          { "name": "Giáp Xên", "qty": "x199", "icon": "/images/items/giap-xen.svg" },
+          { "name": "Ẩn danh", "qty": "x199", "icon": "/images/items/an-danh.svg" },
+          { "name": "Bông tai Porata", "qty": "x1", "icon": "/images/items/bong-tai.svg" },
+          { "name": "Thỏi vàng", "qty": "x35,000", "icon": "/images/items/thoi-vang.svg" },
+          { "name": "Đá bảo vệ", "qty": "x20", "icon": "/images/items/da-bao-ve.svg" }
+        ]
+      },
+      {
+        "rank": 3,
+        "name": "nms1vip",
+        "planet": "Namếc",
+        "avatar": "/images/avatars/namec.svg",
+        "score": "2,253",
+        "cols": 4,
+        "rewards": [
+          { "name": "Cuồng nộ", "qty": "x99", "icon": "/images/items/cuong-no.svg" },
+          { "name": "Bổ khí", "qty": "x99", "icon": "/images/items/bo-khi.svg" },
+          { "name": "Bổ huyết", "qty": "x99", "icon": "/images/items/bo-huyet.svg" },
+          { "name": "Giáp Xên", "qty": "x99", "icon": "/images/items/giap-xen.svg" },
+          { "name": "Ẩn danh", "qty": "x99", "icon": "/images/items/an-danh.svg" },
+          { "name": "Thỏi vàng", "qty": "x20,000", "icon": "/images/items/thoi-vang.svg" },
+          { "name": "Đá bảo vệ", "qty": "x15", "icon": "/images/items/da-bao-ve.svg" }
+        ]
+      },
+      {
+        "rank": 4,
+        "name": "optimus",
+        "planet": "Namếc",
+        "avatar": "/images/avatars/namec.svg",
+        "score": "2,187",
+        "cols": 4,
+        "rewards": [
+          { "name": "Cuồng nộ", "qty": "x99", "icon": "/images/items/cuong-no.svg" },
+          { "name": "Bổ khí", "qty": "x99", "icon": "/images/items/bo-khi.svg" },
+          { "name": "Bổ huyết", "qty": "x99", "icon": "/images/items/bo-huyet.svg" },
+          { "name": "Thỏi vàng", "qty": "x10,000", "icon": "/images/items/thoi-vang.svg" }
+        ]
+      },
+      {
+        "rank": 5,
+        "name": "inosuke",
+        "planet": "Trái Đất",
+        "avatar": "/images/avatars/traidat.svg",
+        "score": "2,173",
+        "cols": 4,
+        "rewards": [
+          { "name": "Cuồng nộ", "qty": "x99", "icon": "/images/items/cuong-no.svg" },
+          { "name": "Bổ khí", "qty": "x99", "icon": "/images/items/bo-khi.svg" },
+          { "name": "Bổ huyết", "qty": "x99", "icon": "/images/items/bo-huyet.svg" },
+          { "name": "Thỏi vàng", "qty": "x10,000", "icon": "/images/items/thoi-vang.svg" }
+        ]
+      },
+      {
+        "rank": 6,
+        "name": "enten",
+        "planet": "Xayda",
+        "avatar": "/images/avatars/xayda.svg",
+        "score": "2,090",
+        "cols": 4,
+        "rewards": [
+          { "name": "Cuồng nộ", "qty": "x99", "icon": "/images/items/cuong-no.svg" },
+          { "name": "Bổ khí", "qty": "x99", "icon": "/images/items/bo-khi.svg" },
+          { "name": "Thỏi vàng", "qty": "x8,000", "icon": "/images/items/thoi-vang.svg" },
+          { "name": "Đá bảo vệ", "qty": "x10", "icon": "/images/items/da-bao-ve.svg" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "top-suc-manh",
+    "title": "ĐUA TOP SỨC MẠNH",
+    "note": "Bảng tổng sắp sức mạnh nhân vật toàn máy chủ NRO Sky.",
+    "scoreLabel": "Sức mạnh",
+    "scoreShort": "SM",
+    "entries": [
+      {
+        "rank": 1,
+        "name": "vegeta",
+        "planet": "Xayda",
+        "avatar": "/images/avatars/xayda.svg",
+        "score": "166.0 Tỷ",
+        "cols": 4,
+        "rewards": [
+          { "name": "Cải trang Beerus", "qty": "x1", "icon": "/images/items/cai-trang.svg" },
+          { "name": "Hộp quà VIP", "qty": "x1", "icon": "/images/items/hop-qua.svg" },
+          { "name": "Ngọc Rồng 1 sao", "qty": "x99", "icon": "/images/items/nr-1s.svg" },
+          { "name": "Thỏi vàng", "qty": "x100,000", "icon": "/images/items/thoi-vang.svg" }
+        ]
+      },
+      {
+        "rank": 2,
+        "name": "hanhxinhh",
+        "planet": "Namếc",
+        "avatar": "/images/avatars/namec.svg",
+        "score": "154.0 Tỷ",
+        "cols": 4,
+        "rewards": [
+          { "name": "Cải trang Beerus", "qty": "x1", "icon": "/images/items/cai-trang.svg" },
+          { "name": "Ngọc Rồng 2 sao", "qty": "x99", "icon": "/images/items/nr-2s.svg" },
+          { "name": "Thỏi vàng", "qty": "x50,000", "icon": "/images/items/thoi-vang.svg" },
+          { "name": "Đá siêu hóa", "qty": "x99", "icon": "/images/items/da-sieu-hoa.svg" }
+        ]
+      },
+      {
+        "rank": 3,
+        "name": "thphus18",
+        "planet": "Trái Đất",
+        "avatar": "/images/avatars/traidat.svg",
+        "score": "100.4 Tỷ",
+        "cols": 4,
+        "rewards": [
+          { "name": "Ngọc Rồng 3 sao", "qty": "x99", "icon": "/images/items/nr-3s.svg" },
+          { "name": "Thỏi vàng", "qty": "x30,000", "icon": "/images/items/thoi-vang.svg" },
+          { "name": "Đá pháp sư", "qty": "x99", "icon": "/images/items/da-phap-su.svg" }
+        ]
+      },
+      {
+        "rank": 4,
+        "name": "tigerxanh",
+        "planet": "Namếc",
+        "avatar": "/images/avatars/namec.svg",
+        "score": "88.2 Tỷ",
+        "cols": 4,
+        "rewards": [
+          { "name": "Ngọc Rồng 4 sao", "qty": "x99", "icon": "/images/items/nr-4s.svg" },
+          { "name": "Thỏi vàng", "qty": "x20,000", "icon": "/images/items/thoi-vang.svg" }
+        ]
+      },
+      {
+        "rank": 5,
+        "name": "chunpksv7",
+        "planet": "Trái Đất",
+        "avatar": "/images/avatars/traidat.svg",
+        "score": "79.5 Tỷ",
+        "cols": 4,
+        "rewards": [
+          { "name": "Ngọc Rồng 5 sao", "qty": "x99", "icon": "/images/items/nr-5s.svg" },
+          { "name": "Thỏi vàng", "qty": "x15,000", "icon": "/images/items/thoi-vang.svg" }
+        ]
+      }
+    ]
+  }
+]

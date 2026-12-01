@@ -1,0 +1,25 @@
+{
+  "name": "nro-portal-web",
+  "version": "1.0.0",
+  "description": "Cổng thông tin, tin tức, giftcode, bảng xếp hạng và hỗ trợ người chơi Ngọc Rồng Online (lấy cảm hứng từ nrobang.xyz)",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "keywords": [
+    "ngoc-rong-online",
+    "nro",
+    "game-portal",
+    "express",
+    "nodejs"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}

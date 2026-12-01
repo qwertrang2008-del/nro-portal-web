@@ -1,0 +1,58 @@
+[
+  {
+    "id": "giftcode-tan-thu",
+    "question": "Giftcode tân thủ là gì?",
+    "keywords": ["giftcode", "code", "tan thu", "qua", "nhap code", "ma qua"],
+    "answer": "Các Giftcode đang hoạt động trên NRO Sky gồm: tanthu, nangcap, saophale, bongocrong, manhthiensu, bongtai, thoivang.\nBạn có thể vào mục Giftcode để sao chép hoặc nhập code đổi quà trực tiếp cho nhân vật (gặp Quy Lão / Santa hoặc dùng bảng Nhập Giftcode trên web).",
+    "source": { "title": "Danh sách Giftcode miễn phí", "url": "/giftcode" },
+    "related": ["tai-iphone", "san-de-tu", "choi-tren-web"]
+  },
+  {
+    "id": "tai-iphone",
+    "question": "Cách tải game trên iPhone?",
+    "keywords": ["iphone", "ios", "ipa", "apple", "chung chi", "tai iphone"],
+    "answer": "Để cài NRO Sky trên iPhone (.ipa):\n1. Tải tệp .ipa tại mục iPhone.\n2. Cài đặt qua chứng chỉ cá nhân hoặc công cụ Sideloadly / AltStore.\n3. Bật Chế độ nhà phát triển trong Cài đặt → Quyền riêng tư & Bảo mật trước khi mở game.",
+    "source": { "title": "Hướng dẫn cài đặt trên iPhone", "url": "/iphone" },
+    "related": ["choi-tren-web", "vps-treo-game", "giftcode-tan-thu"]
+  },
+  {
+    "id": "choi-tren-web",
+    "question": "Làm sao chơi ngay trên trình duyệt?",
+    "keywords": ["choi ngay", "web", "webgl", "trinh duyet", "chrome", "pc", "android", "java"],
+    "answer": "Bạn có thể bấm nút 'Chơi ngay' ở thanh menu để mở bản WebGL trực tiếp trên Chrome, hoặc tải bản cài đặt riêng cho Android (.apk), Máy tính (.zip) và Java (.jar) ở thanh tải nhanh.",
+    "source": { "title": "Chơi NRO Sky trên trình duyệt", "url": "/choi-ngay" },
+    "related": ["tai-iphone", "vps-treo-game", "giftcode-tan-thu"]
+  },
+  {
+    "id": "san-de-tu",
+    "question": "Cách kiếm đệ tử và Bông tai Porata?",
+    "keywords": ["de tu", "bong tai", "porata", "hop the", "mabu", "broly"],
+    "answer": "Bạn có thể sở hữu đệ tử thường khi đánh bại Super Broly tại các map ngoài trời, hoặc thu thập Trứng Mabư lúc 22h hàng ngày.\nSau khi có đệ tử, hãy dùng code 'bongtai' để nhận Bông tai Porata và mảnh hồn nâng cấp tại Bà Hạt Mít (Đảo Kamê).",
+    "source": { "title": "Cơ chế đệ tử", "url": "/bai-viet/co-che-de-tu-gioi-thieu" },
+    "related": ["giftcode-tan-thu", "san-boss", "trang-bi-kich-hoat"]
+  },
+  {
+    "id": "trang-bi-kich-hoat",
+    "question": "Cách kiếm set kích hoạt và đồ Thiên Sứ?",
+    "keywords": ["trang bi", "kich hoat", "skh", "thien su", "huy diet", "sao pha le", "dap do"],
+    "answer": "Set Kích Hoạt thường rơi khi đánh quái tại 3 map đầu mỗi hành tinh. Trang bị Thần Linh có thể nâng cấp dần lên Hủy Diệt và Thiên Sứ bằng mảnh trang bị và Đá Pháp Sư tại Bà Hạt Mít.",
+    "source": { "title": "Cơ chế trang bị", "url": "/bai-viet/co-che-trang-bi-gioi-thieu" },
+    "related": ["san-de-tu", "san-boss", "giftcode-tan-thu"]
+  },
+  {
+    "id": "san-boss",
+    "question": "Lịch Boss và cách săn Ngọc Rồng?",
+    "keywords": ["boss", "ngoc rong", "fide", "xen", "black goku", "jiren"],
+    "answer": "Boss Thế Giới hồi sinh mỗi 15 phút với thông báo khu vực trên kênh hệ thống. Bạn cũng có thể đi Phó bản Doanh trại Độc Nhãn hoặc Con Đường Rắn Độc cùng bang hội mỗi ngày.",
+    "source": { "title": "Cơ chế boss", "url": "/bai-viet/co-che-boss-gioi-thieu" },
+    "related": ["trang-bi-kich-hoat", "san-de-tu", "giftcode-tan-thu"]
+  },
+  {
+    "id": "vps-treo-game",
+    "question": "VPS treo game và tool quản lý là gì?",
+    "keywords": ["vps", "treo nick", "tool", "auto", "treo game", "manager"],
+    "answer": "VPS Game giúp treo nhiều cửa sổ tài khoản 24/7 trên máy chủ từ xa mà không cần bật máy tính ở nhà, đi kèm bộ quản lý NRO Sky Manager tự đăng nhập, tự hồi sinh và chuyển map nhanh.",
+    "source": { "title": "Thông tin VPS Game", "url": "/vps" },
+    "related": ["choi-tren-web", "tai-iphone", "giftcode-tan-thu"]
+  }
+]
