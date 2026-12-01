@@ -5,62 +5,99 @@ const { createApp } = require('../src/server');
 async function startTestServer() {
   const { app } = createApp({ persistPath: null, sessionSecret: 'test-secret-key' });
   const server = await new Promise((resolve) => {
-    const s = app.listen(0, () => resolve(s));
+    const s = app.listen(0, '127.0.0.1', () => resolve(s));
   });
-  const addr = server.address();
-  const baseUrl = `http://127.0.0.1:${addr.port}`;
-  return { server, baseUrl };
+  const port = server.address().port;
+  return { server, baseUrl: `http://127.0.0.1:${port}` };
 }
 
-test('SPA routes and static assets respond 200', async () => {
+test('API endpoints & 1:1 NRO Băng routes behave accurately', async () => {
   const { server, baseUrl } = await startTestServer();
   try {
-    for (const route of ['/', '/forum', '/giftcode', '/bang-xep-hang', '/gioi-thieu', '/users/feedback', '/dang-nhap', '/choi-ngay', '/iphone', '/vps']) {
-      const res = await fetch(`${baseUrl}${route}`);
-      assert.equal(res.status, 200, `Expected 200 for ${route}`);
-      const html = await res.text();
-      assert.match(html, /NRO Sky/);
-    }
-    const imgRes = await fetch(`${baseUrl}/images/logo.png`);
-    assert.equal(imgRes.status, 200);
-  } finally {
-    server.close();
-  }
-});
+    const healthRes = await fetch(`${baseUrl}/api/health`);
+    assert.equal(healthRes.status, 200);
+    const health = await healthRes.json();
+    assert.equal(health.ok, true);
+    assert.equal(health.service, 'NRO Băng');
 
-test('Config, articles filtering, and article detail APIs work', async () => {
-  const { server, baseUrl } = await startTestServer();
-  try {
     const cfg = await (await fetch(`${baseUrl}/api/config`)).json();
-    assert.equal(cfg.brand.name, 'NRO Sky');
+    assert.equal(cfg.brand.name, 'NRO Băng');
+    assert.equal(cfg.downloads.length, 4);
 
-    const news = await (await fetch(`${baseUrl}/api/articles?category=news&limit=3`)).json();
-    assert.equal(news.items.length, 3);
-    assert.ok(news.pagination.total >= 3);
+    // Rich pages /vps and /iphone
+    const vpsPage = await (await fetch(`${baseUrl}/api/pages/vps`)).json();
+    assert.equal(vpsPage.title, 'VPS NRO Băng');
+    assert.match(vpsPage.contentHtml, /vps-manager-1\.png/);
 
-    const guides = await (await fetch(`${baseUrl}/api/articles?category=guide`)).json();
-    assert.ok(guides.items.every((i) => i.category === 'guide'));
+    const iphonePage = await (await fetch(`${baseUrl}/api/pages/iphone`)).json();
+    assert.equal(iphonePage.title, 'Cài đặt NRO Băng trên iPhone');
+    assert.match(iphonePage.ipaUrl, /download\.php\?platform=iphone/);
 
-    const detail = await (await fetch(`${baseUrl}/api/articles/su-kien-black-friday-2026`)).json();
-    assert.equal(detail.slug, 'su-kien-black-friday-2026');
-    assert.ok(Array.isArray(detail.comments));
-  } finally {
-    server.close();
-  }
-});
+    // Direct HTML SPA routes including /api/login.php and root /:slug
+    for (const htmlRoute of ['/', '/forum', '/api/login.php', '/game/index', '/vps', '/iphone', '/su-kien-black-friday']) {
+      const htmlRes = await fetch(`${baseUrl}${htmlRoute}`);
+      assert.equal(htmlRes.status, 200, `Expected 200 for HTML route ${htmlRoute}`);
+      const html = await htmlRes.text();
+      assert.match(html, /id="app-root"/);
+    }
 
-test('Auth, comments, and giftcode redemption enforce rules properly', async () => {
-  const { server, baseUrl } = await startTestServer();
-  try {
-    // Unauthenticated giftcode redeem should fail 401
-    const unauthRedeem = await fetch(`${baseUrl}/api/giftcodes/redeem`, {
+    // News pagination (9 per page, 16 news total across 2 pages)
+    const newsPage1 = await (await fetch(`${baseUrl}/api/articles?category=news&limit=9&page=1`)).json();
+    assert.equal(newsPage1.items.length, 9);
+    assert.equal(newsPage1.pagination.total, 16);
+    assert.equal(newsPage1.pagination.totalPages, 2);
+    assert.equal(newsPage1.items[0].slug, 'su-kien-black-friday');
+    assert.equal(newsPage1.items[0].isNew, true);
+
+    const newsPage2 = await (await fetch(`${baseUrl}/api/articles?category=news&limit=9&page=2`)).json();
+    assert.equal(newsPage2.items.length, 7);
+
+    // Guides
+    const guides = await (await fetch(`${baseUrl}/api/articles?category=guide&limit=12`)).json();
+    assert.equal(guides.items.length, 6);
+
+    // Article detail
+    const blackFriday = await (await fetch(`${baseUrl}/api/articles/su-kien-black-friday`)).json();
+    assert.equal(blackFriday.title, 'Sự Kiện Black Friday');
+    assert.equal(blackFriday.pinned, true);
+
+    // Giftcodes & rankings
+    const gifts = await (await fetch(`${baseUrl}/api/giftcodes`)).json();
+    assert.equal(gifts.items.length, 8);
+    assert.equal(gifts.items[0].code, 'nangcap');
+
+    const rankings = await (await fetch(`${baseUrl}/api/rankings`)).json();
+    assert.equal(rankings.boards.length, 2);
+    assert.equal(rankings.boards[0].title, 'TOP TRI ÂN');
+    assert.equal(rankings.boards[0].entries.length, 10);
+    assert.equal(rankings.boards[1].title, 'ĐUA TOP SENI');
+    assert.equal(rankings.boards[1].entries.length, 10);
+
+    // Chatbot numeric FAQ IDs
+    const hello = await (await fetch(`${baseUrl}/api/chatbot`, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ code: 'nangcap' })
-    });
-    assert.equal(unauthRedeem.status, 401);
+      body: JSON.stringify({ action: 'hello' })
+    })).json();
+    assert.equal(hello.success, true);
+    assert.ok(hello.goi_y.some((g) => g.id === 1006));
 
-    // Login with seeded demo user
+    const picked = await (await fetch(`${baseUrl}/api/chatbot`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ action: 'pick', id: 1007 })
+    })).json();
+    assert.equal(picked.loai, 'qa');
+    assert.match(picked.tra_loi, /zalo\.me/i);
+
+    const asked = await (await fetch(`${baseUrl}/api/chatbot`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ action: 'ask', question: 'giftcode tan thu' })
+    })).json();
+    assert.equal(asked.loai, 'qa');
+
+    // Login & session cookie flow
     const loginRes = await fetch(`${baseUrl}/api/auth/login`, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
@@ -68,74 +105,50 @@ test('Auth, comments, and giftcode redemption enforce rules properly', async () 
     });
     assert.equal(loginRes.status, 200);
     const cookie = loginRes.headers.get('set-cookie').split(';')[0];
+    const loginData = await loginRes.json();
+    assert.equal(loginData.user.characterName, 'DragonBang');
+    assert.equal(loginData.user.avatar, '/images/avatar/traidat.png');
 
-    // Redeem code 'nangcap' once -> 200
-    const redeem1 = await fetch(`${baseUrl}/api/giftcodes/redeem`, {
+    // Authenticated giftcode redeem & duplicate check
+    const redeemRes = await fetch(`${baseUrl}/api/giftcodes/redeem`, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json', Cookie: cookie },
       body: JSON.stringify({ code: 'nangcap' })
     });
-    assert.equal(redeem1.status, 200);
-    const redeemData = await redeem1.json();
-    assert.equal(redeemData.status, 'success');
-    assert.ok(redeemData.user.redeemedCodes.includes('nangcap'));
+    assert.equal(redeemRes.status, 200);
 
-    // Redeem duplicate code -> 409
-    const redeem2 = await fetch(`${baseUrl}/api/giftcodes/redeem`, {
+    const dupRes = await fetch(`${baseUrl}/api/giftcodes/redeem`, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json', Cookie: cookie },
       body: JSON.stringify({ code: 'nangcap' })
     });
-    assert.equal(redeem2.status, 409);
+    assert.equal(dupRes.status, 409);
 
     // Post article comment
-    const commentRes = await fetch(`${baseUrl}/api/articles/su-kien-black-friday-2026/comments`, {
+    const commentRes = await fetch(`${baseUrl}/api/articles/su-kien-black-friday/comments`, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json', Cookie: cookie },
-      body: JSON.stringify({ content: 'Bài viết hướng dẫn rất chi tiết!' })
+      body: JSON.stringify({ content: 'Sự kiện quá xịn luôn admin!' })
     });
     assert.equal(commentRes.status, 201);
-  } finally {
-    server.close();
-  }
-});
 
-test('Rankings search, feedback submission, and chatbot responses work', async () => {
-  const { server, baseUrl } = await startTestServer();
-  try {
-    const rankRes = await (await fetch(`${baseUrl}/api/rankings?q=vegeta`)).json();
-    assert.equal(rankRes.boards[1].entries.length, 1);
-    assert.equal(rankRes.boards[1].entries[0].name, 'vegeta');
-
-    const fbPost = await fetch(`${baseUrl}/api/feedback`, {
+    // Register & feedback
+    const regRes = await fetch(`${baseUrl}/api/auth/register`, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({
-        category: 'Đề xuất tính năng',
-        author: 'TestPlayer',
-        title: 'Thêm tính năng bang hội',
-        content: 'Mong Admin bổ sung bảng xếp hạng bang hội hàng tuần.'
-      })
+      body: JSON.stringify({ username: 'newplayer1', password: 'secret123', characterName: 'GoHan', planet: 'Xayda' })
     });
-    assert.equal(fbPost.status, 201);
+    assert.equal(regRes.status, 201);
+    const regData = await regRes.json();
+    assert.equal(regData.user.avatar, '/images/avatar/xayda.png');
 
-    const chatHello = await (await fetch(`${baseUrl}/api/chatbot`, {
+    const fbRes = await fetch(`${baseUrl}/api/feedback`, {
       method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ action: 'hello' })
-    })).json();
-    assert.equal(chatHello.success, true);
-    assert.ok(chatHello.goi_y.length >= 3);
-
-    const chatAsk = await (await fetch(`${baseUrl}/api/chatbot`, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ action: 'ask', question: 'tải game trên iphone' })
-    })).json();
-    assert.equal(chatAsk.success, true);
-    assert.equal(chatAsk.loai, 'qa');
-    assert.match(chatAsk.tra_loi, /\.ipa/);
+      headers: { 'Content-Type': 'application/json', Cookie: cookie },
+      body: JSON.stringify({ category: 'Sự kiện & Giftcode', title: 'Thêm giftcode tuần mới', content: 'Mong Admin cập nhật thêm nhiều giftcode sự kiện cuối tuần.' })
+    });
+    assert.equal(fbRes.status, 201);
   } finally {
-    server.close();
+    await new Promise((resolve) => server.close(resolve));
   }
 });

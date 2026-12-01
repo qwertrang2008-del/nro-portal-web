@@ -1,58 +1,58 @@
 [
   {
-    "id": "giftcode-tan-thu",
-    "question": "Giftcode tân thủ là gì?",
-    "keywords": ["giftcode", "code", "tan thu", "qua", "nhap code", "ma qua"],
-    "answer": "Các Giftcode đang hoạt động trên NRO Sky gồm: tanthu, nangcap, saophale, bongocrong, manhthiensu, bongtai, thoivang.\nBạn có thể vào mục Giftcode để sao chép hoặc nhập code đổi quà trực tiếp cho nhân vật (gặp Quy Lão / Santa hoặc dùng bảng Nhập Giftcode trên web).",
-    "source": { "title": "Danh sách Giftcode miễn phí", "url": "/giftcode" },
-    "related": ["tai-iphone", "san-de-tu", "choi-tren-web"]
+    "id": 1006,
+    "question": "Giftcode lấy ở đâu?",
+    "keywords": ["giftcode", "code", "ma qua", "qua tang", "tan thu", "nangcap", "thoivang"],
+    "answer": "Các mã giftcode đang phát được đăng ở trang Giftcode: https://nrobang.xyz/giftcode",
+    "source": { "title": "Trang Giftcode", "url": "/giftcode" },
+    "related": [1003, 1011]
   },
   {
-    "id": "tai-iphone",
-    "question": "Cách tải game trên iPhone?",
-    "keywords": ["iphone", "ios", "ipa", "apple", "chung chi", "tai iphone"],
-    "answer": "Để cài NRO Sky trên iPhone (.ipa):\n1. Tải tệp .ipa tại mục iPhone.\n2. Cài đặt qua chứng chỉ cá nhân hoặc công cụ Sideloadly / AltStore.\n3. Bật Chế độ nhà phát triển trong Cài đặt → Quyền riêng tư & Bảo mật trước khi mở game.",
-    "source": { "title": "Hướng dẫn cài đặt trên iPhone", "url": "/iphone" },
-    "related": ["choi-tren-web", "vps-treo-game", "giftcode-tan-thu"]
+    "id": 1007,
+    "question": "Liên hệ admin ở đâu?",
+    "keywords": ["admin", "lien he", "zalo", "nhom", "ho tro", "bao loi", "gop y"],
+    "answer": "Bạn nhắn admin trong nhóm Zalo của game: https://zalo.me/g/d0sj3gexwldridcas2em\nMuốn báo lỗi hoặc góp ý thì gửi ở trang Góp ý.",
+    "source": { "title": "Trang Góp ý", "url": "/users/feedback" },
+    "related": [1006, 1003]
   },
   {
-    "id": "choi-tren-web",
-    "question": "Làm sao chơi ngay trên trình duyệt?",
-    "keywords": ["choi ngay", "web", "webgl", "trinh duyet", "chrome", "pc", "android", "java"],
-    "answer": "Bạn có thể bấm nút 'Chơi ngay' ở thanh menu để mở bản WebGL trực tiếp trên Chrome, hoặc tải bản cài đặt riêng cho Android (.apk), Máy tính (.zip) và Java (.jar) ở thanh tải nhanh.",
-    "source": { "title": "Chơi NRO Sky trên trình duyệt", "url": "/choi-ngay" },
-    "related": ["tai-iphone", "vps-treo-game", "giftcode-tan-thu"]
+    "id": 1003,
+    "question": "Tải game ở đâu?",
+    "keywords": ["tai game", "download", "android", "may tinh", "pc", "java", "choi ngay", "web"],
+    "answer": "Bạn tải game bằng các nút Android, Máy tính, Java, iPhone ở đầu trang web. Muốn chơi ngay không cần cài thì bấm Chơi ngay.",
+    "source": { "title": "Chơi NRO Băng trên web", "url": "/game/index" },
+    "related": [1008, 1006]
   },
   {
-    "id": "san-de-tu",
-    "question": "Cách kiếm đệ tử và Bông tai Porata?",
-    "keywords": ["de tu", "bong tai", "porata", "hop the", "mabu", "broly"],
-    "answer": "Bạn có thể sở hữu đệ tử thường khi đánh bại Super Broly tại các map ngoài trời, hoặc thu thập Trứng Mabư lúc 22h hàng ngày.\nSau khi có đệ tử, hãy dùng code 'bongtai' để nhận Bông tai Porata và mảnh hồn nâng cấp tại Bà Hạt Mít (Đảo Kamê).",
-    "source": { "title": "Cơ chế đệ tử", "url": "/bai-viet/co-che-de-tu-gioi-thieu" },
-    "related": ["giftcode-tan-thu", "san-boss", "trang-bi-kich-hoat"]
+    "id": 1011,
+    "question": "Tin tức, sự kiện mới xem ở đâu?",
+    "keywords": ["tin tuc", "su kien", "cap nhat", "black friday", "bao tri", "forum", "moi"],
+    "answer": "Các bài cập nhật và sự kiện mới nhất được đăng ở trang Tin tức (gồm 16 bài cập nhật & sự kiện).",
+    "source": { "title": "Trang Tin tức", "url": "/forum" },
+    "related": [1006, 1009]
   },
   {
-    "id": "trang-bi-kich-hoat",
-    "question": "Cách kiếm set kích hoạt và đồ Thiên Sứ?",
-    "keywords": ["trang bi", "kich hoat", "skh", "thien su", "huy diet", "sao pha le", "dap do"],
-    "answer": "Set Kích Hoạt thường rơi khi đánh quái tại 3 map đầu mỗi hành tinh. Trang bị Thần Linh có thể nâng cấp dần lên Hủy Diệt và Thiên Sứ bằng mảnh trang bị và Đá Pháp Sư tại Bà Hạt Mít.",
-    "source": { "title": "Cơ chế trang bị", "url": "/bai-viet/co-che-trang-bi-gioi-thieu" },
-    "related": ["san-de-tu", "san-boss", "giftcode-tan-thu"]
+    "id": 1008,
+    "question": "Cài đặt trên iPhone như thế nào?",
+    "keywords": ["iphone", "ios", "ipa", "chung chi", "muacert", "apple"],
+    "answer": "Bạn tải tệp .ipa tại trang iPhone, ký chứng chỉ qua muacert.com và bật Chế độ nhà phát triển trên iPhone để chơi.",
+    "source": { "title": "Hướng dẫn iPhone", "url": "/iphone" },
+    "related": [1003, 1007]
   },
   {
-    "id": "san-boss",
-    "question": "Lịch Boss và cách săn Ngọc Rồng?",
-    "keywords": ["boss", "ngoc rong", "fide", "xen", "black goku", "jiren"],
-    "answer": "Boss Thế Giới hồi sinh mỗi 15 phút với thông báo khu vực trên kênh hệ thống. Bạn cũng có thể đi Phó bản Doanh trại Độc Nhãn hoặc Con Đường Rắn Độc cùng bang hội mỗi ngày.",
-    "source": { "title": "Cơ chế boss", "url": "/bai-viet/co-che-boss-gioi-thieu" },
-    "related": ["trang-bi-kich-hoat", "san-de-tu", "giftcode-tan-thu"]
+    "id": 1009,
+    "question": "Bảng xếp hạng và sự kiện Top ở đâu?",
+    "keywords": ["bang xep hang", "bxh", "top", "seni", "tri an", "dua top"],
+    "answer": "Bạn có thể theo dõi TOP TRI ÂN và ĐUA TOP SENI cùng phần thưởng chi tiết tại trang Bảng xếp hạng.",
+    "source": { "title": "Bảng xếp hạng", "url": "/bang-xep-hang" },
+    "related": [1011, 1006]
   },
   {
-    "id": "vps-treo-game",
-    "question": "VPS treo game và tool quản lý là gì?",
-    "keywords": ["vps", "treo nick", "tool", "auto", "treo game", "manager"],
-    "answer": "VPS Game giúp treo nhiều cửa sổ tài khoản 24/7 trên máy chủ từ xa mà không cần bật máy tính ở nhà, đi kèm bộ quản lý NRO Sky Manager tự đăng nhập, tự hồi sinh và chuyển map nhanh.",
+    "id": 1010,
+    "question": "VPS treo game là gì?",
+    "keywords": ["vps", "treo nick", "treo game", "manager", "tool"],
+    "answer": "VPS treo game đi kèm công cụ NroBang Manager giúp quản lý nhiều tài khoản, tự đăng nhập, tự hồi sinh và di chuyển nhanh 24/7.",
     "source": { "title": "Thông tin VPS Game", "url": "/vps" },
-    "related": ["choi-tren-web", "tai-iphone", "giftcode-tan-thu"]
+    "related": [1007, 1003]
   }
 ]

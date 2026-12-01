@@ -1,291 +1,437 @@
+/* Khung chat tro ly hoi dap (goc phai duoi) - 11/11/2026. Markup do Assets/Js/chatbot.js dung.
+   Web co luat ep co chu toi thieu 15px (modern-site.css: font-size: max(15px, 1em) !important) nen chu nho o day
+   phai kem !important. Link trong web mac dinh khong gach chan / thua mau, nen link trong khung chat dat lai ro. */
 .nro-chat {
-  position: fixed;
-  z-index: 1100;
-  right: 18px;
-  bottom: 18px;
-  font-family: "Be Vietnam Pro", "Segoe UI", Arial, sans-serif;
-  line-height: 1.5;
-  color: #173b52;
+    position: fixed;
+    z-index: 1100;
+    right: 18px;
+    bottom: 18px;
+    font-family: Inter, "Segoe UI", Arial, sans-serif;
+    line-height: 1.5;
+    color: #173b52;
 }
 
-.nro-chat button {
-  font: inherit;
-  cursor: pointer;
+.modern-site .nro-chat button {
+    font: inherit;
+    cursor: pointer;
 }
 
-.nro-chat .nro-chat-nut {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 58px;
-  height: 58px;
-  margin-left: auto;
-  padding: 0;
-  border: 0;
-  border-radius: 50%;
-  background: linear-gradient(135deg, #0a8fc2, #155f86);
-  box-shadow: 0 10px 26px rgba(18, 59, 89, 0.35);
-  color: #fff;
-  transition: transform 0.15s ease;
+.modern-site .nro-chat .nro-chat-nut {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 58px;
+    height: 58px;
+    margin-left: auto;
+    padding: 0;
+    border: 0;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #0a8fc2, #155f86);
+    box-shadow: 0 10px 26px rgba(18, 59, 89, .35);
+    color: #fff;
+    transition: transform .15s ease;
 }
 
-.nro-chat .nro-chat-nut:hover {
-  transform: scale(1.06);
+.modern-site .nro-chat .nro-chat-nut:hover {
+    transform: scale(1.06);
 }
 
-.nro-chat .nro-chat-nut .bi {
-  font-size: 25px;
-  line-height: 1;
-}
-
-.nro-chat--dang-moi .nro-chat-nut {
-  animation: nro-chat-pulse 2s infinite;
-}
-
-@keyframes nro-chat-pulse {
-  0%, 100% { box-shadow: 0 10px 26px rgba(18, 59, 89, 0.35), 0 0 0 0 rgba(10, 143, 194, 0.45); }
-  50% { box-shadow: 0 10px 26px rgba(18, 59, 89, 0.35), 0 0 0 10px rgba(10, 143, 194, 0); }
-}
-
-.nro-chat .nro-chat-moi {
-  position: absolute;
-  right: 70px;
-  bottom: 8px;
-  display: flex;
-  align-items: center;
-  gap: 6px;
-  white-space: nowrap;
-  padding: 8px 12px;
-  border: 1px solid #bfe0ef;
-  border-radius: 14px;
-  background: #fff;
-  box-shadow: 0 10px 24px rgba(18, 59, 89, 0.18);
-}
-
-.nro-chat .nro-chat-moi-chu {
-  border: 0;
-  background: none;
-  color: #155f86;
-  font-size: 13.5px;
-  font-weight: 700;
-  padding: 0;
-}
-
-.nro-chat .nro-chat-moi-dong {
-  border: 0;
-  background: #eff7fb;
-  color: #617c8c;
-  width: 22px;
-  height: 22px;
-  border-radius: 50%;
-  display: grid;
-  place-items: center;
-  padding: 0;
+.modern-site .nro-chat .nro-chat-nut .bi {
+    font-size: 26px !important;
+    line-height: 1;
 }
 
 .nro-chat .nro-chat-khung {
-  display: flex;
-  flex-direction: column;
-  width: 370px;
-  max-width: calc(100vw - 24px);
-  height: 530px;
-  max-height: calc(100vh - 110px);
-  margin-bottom: 12px;
-  overflow: hidden;
-  border: 1px solid #cfe3ee;
-  border-radius: 16px;
-  background: #fff;
-  box-shadow: 0 18px 46px rgba(18, 59, 89, 0.28);
+    display: flex;
+    flex-direction: column;
+    width: 370px;
+    max-width: calc(100vw - 24px);
+    height: 540px;
+    max-height: calc(100vh - 110px);
+    max-height: calc(100dvh - 110px);
+    margin-bottom: 12px;
+    overflow: hidden;
+    border: 1px solid #cfe3ee;
+    border-radius: 16px;
+    background: #fff;
+    box-shadow: 0 18px 46px rgba(18, 59, 89, .28);
 }
 
 .nro-chat .nro-chat-khung[hidden] {
-  display: none;
+    display: none;
 }
 
 .nro-chat .nro-chat-dau {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  padding: 12px 14px;
-  background: linear-gradient(120deg, #123b59, #176b93);
-  color: #fff;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 14px;
+    background: linear-gradient(120deg, #123b59, #176b93);
+    color: #fff;
 }
 
 .nro-chat .nro-chat-dau img {
-  width: 36px;
-  height: 36px;
-  border-radius: 50%;
-  background: #fff;
-  object-fit: contain;
-  padding: 2px;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background: #fff;
+    object-fit: contain;
 }
 
 .nro-chat .nro-chat-ten {
-  flex: 1;
-  min-width: 0;
+    flex: 1;
+    min-width: 0;
 }
 
 .nro-chat .nro-chat-ten strong {
-  display: block;
-  font-size: 15px;
+    display: block;
+    font-size: 16px !important;
 }
 
 .nro-chat .nro-chat-ten span {
-  display: block;
-  font-size: 12px;
-  opacity: 0.85;
+    display: block;
+    font-size: 12.5px !important;
+    opacity: .85;
 }
 
-.nro-chat .nro-chat-dong {
-  width: 34px;
-  height: 34px;
-  padding: 0;
-  border: 0;
-  border-radius: 8px;
-  background: rgba(255, 255, 255, 0.14);
-  color: #fff;
+.modern-site .nro-chat .nro-chat-dong {
+    width: 34px;
+    height: 34px;
+    padding: 0;
+    border: 0;
+    border-radius: 8px;
+    background: rgba(255, 255, 255, .14);
+    color: #fff;
 }
 
-.nro-chat .nro-chat-dong:hover {
-  background: rgba(255, 255, 255, 0.26);
+.modern-site .nro-chat .nro-chat-dong:hover {
+    background: rgba(255, 255, 255, .26);
+}
+
+.nro-chat .nro-chat-bao {
+    padding: 6px 12px;
+    background: #fff3e0;
+    color: #8a4b00;
+    font-size: 12.5px !important;
+    font-weight: 600;
 }
 
 .nro-chat .nro-chat-tin {
-  flex: 1;
-  overflow-y: auto;
-  padding: 14px 12px;
-  background: #f3f9fc;
+    flex: 1;
+    overflow-y: auto;
+    padding: 14px 12px;
+    background: #f3f9fc;
+    overscroll-behavior: contain;
 }
 
 .nro-chat .nro-chat-dong-tin {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  margin-bottom: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin-bottom: 10px;
 }
 
 .nro-chat .nro-chat-dong-tin--toi {
-  align-items: flex-end;
+    align-items: flex-end;
 }
 
 .nro-chat .nro-chat-bong {
-  max-width: 88%;
-  padding: 9px 12px;
-  border: 1px solid #d7eaf2;
-  border-radius: 14px 14px 14px 4px;
-  background: #fff;
-  font-size: 14px;
-  overflow-wrap: anywhere;
-  white-space: pre-line;
+    max-width: 88%;
+    padding: 9px 12px;
+    border: 1px solid #d7eaf2;
+    border-radius: 14px 14px 14px 4px;
+    background: #fff;
+    font-size: 15px !important;
+    overflow-wrap: anywhere;
+    white-space: pre-line;
 }
 
 .nro-chat .nro-chat-dong-tin--toi .nro-chat-bong {
-  border-color: #087fae;
-  border-radius: 14px 14px 4px 14px;
-  background: #087fae;
-  color: #fff;
+    border-color: #087fae;
+    border-radius: 14px 14px 4px 14px;
+    background: #087fae;
+    color: #fff;
 }
 
 .nro-chat .nro-chat-tieu-de {
-  display: block;
-  margin-bottom: 4px;
-  color: #155f86;
-  font-weight: 700;
+    display: block;
+    margin-bottom: 4px;
+    color: #155f86;
+    font-weight: 700;
 }
 
-.nro-chat .nro-chat-bong a {
-  color: #087fae;
-  font-weight: 600;
-  text-decoration: underline;
+body.modern-site .nro-chat .nro-chat-bong a {
+    color: #087fae;
+    font-weight: 600;
+    text-decoration: underline;
 }
 
 .nro-chat .nro-chat-nguon {
-  display: block;
-  margin-top: 8px;
-  padding-top: 7px;
-  border-top: 1px dashed #cfe3ee;
-  font-size: 13px;
+    display: block;
+    margin-top: 8px;
+    padding-top: 7px;
+    border-top: 1px dashed #cfe3ee;
+    font-size: 13.5px !important;
+}
+
+.nro-chat .nro-chat-ghi-chu {
+    display: block;
+    margin-top: 8px;
+    padding-top: 7px;
+    border-top: 1px dashed #cfe3ee;
+    color: #8a4b00;
+    font-size: 12.5px !important;
 }
 
 .nro-chat .nro-chat-chon {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 6px;
-  max-width: 96%;
-  margin-top: 6px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    max-width: 96%;
+    margin-top: 6px;
 }
 
 .nro-chat .nro-chat-nhan {
-  width: 100%;
-  color: #617c8c;
-  font-size: 12px;
+    width: 100%;
+    color: #617c8c;
+    font-size: 12.5px !important;
 }
 
-.nro-chat .nro-chat-chon button {
-  padding: 6px 11px;
-  border: 1px solid #9fd0e6;
-  border-radius: 999px;
-  background: #fff;
-  color: #155f86;
-  font-size: 13px;
-  font-weight: 600;
-  text-align: left;
+.modern-site .nro-chat .nro-chat-chon button {
+    padding: 6px 11px;
+    border: 1px solid #9fd0e6;
+    border-radius: 999px;
+    background: #fff;
+    color: #155f86;
+    font-size: 13.5px !important;
+    font-weight: 600;
+    text-align: left;
 }
 
-.nro-chat .nro-chat-chon button:hover:not(:disabled) {
-  background: #e4f4fb;
+.modern-site .nro-chat .nro-chat-chon button:hover:not(:disabled) {
+    background: #e4f4fb;
+}
+
+.modern-site .nro-chat .nro-chat-chon button:disabled {
+    opacity: .55;
+    cursor: default;
 }
 
 .nro-chat .nro-chat-danh-gia {
-  margin-top: 5px;
-  color: #617c8c;
-  font-size: 12px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-top: 5px;
+    color: #617c8c;
+    font-size: 12.5px !important;
 }
 
-.nro-chat .nro-chat-danh-gia button {
-  padding: 0;
-  border: 0;
-  background: none;
-  color: #8aa3b1;
-  font-size: 11.5px;
+.modern-site .nro-chat .nro-chat-danh-gia button {
+    padding: 0 2px;
+    border: 0;
+    background: none;
+    color: #8aa3b1;
+    font-size: 11.5px !important;
+    text-decoration: none;
 }
 
-.nro-chat .nro-chat-danh-gia button:hover {
-  color: #a12622;
+.modern-site .nro-chat .nro-chat-danh-gia button:hover {
+    color: #a12622;
+}
+
+.nro-chat .nro-chat-cho .nro-chat-bong {
+    color: #617c8c;
+    font-style: italic;
 }
 
 .nro-chat .nro-chat-nhap {
-  display: flex;
-  gap: 8px;
-  padding: 10px;
-  border-top: 1px solid #dcecf4;
-  background: #fff;
+    display: flex;
+    gap: 8px;
+    padding: 10px;
+    border-top: 1px solid #d7eaf2;
+    background: #fff;
 }
 
-.nro-chat .nro-chat-nhap input {
-  flex: 1;
-  min-width: 0;
-  padding: 8px 12px;
-  border: 1px solid #cce0ea;
-  border-radius: 999px;
-  outline: none;
-  font-size: 14px;
+.modern-site .nro-chat .nro-chat-nhap input[type="text"] {
+    flex: 1;
+    min-width: 0;
+    padding: 10px 12px;
+    border: 1px solid #cfe3ee;
+    border-radius: 999px;
+    background: #fff;
+    color: #173b52;
+    /* PHAI tu 16px tro len: iPhone (Safari) tu phong to ca trang khi bam vao o nhap co chu nho hon 16px, lam khung chat
+       bi che hai ben (user gap 12/11/2026). */
+    font-size: 16px !important;
 }
 
-.nro-chat .nro-chat-nhap button {
-  width: 38px;
-  height: 38px;
-  border: 0;
-  border-radius: 50%;
-  background: #087fae;
-  color: #fff;
-  display: grid;
-  place-items: center;
+.modern-site .nro-chat .nro-chat-nhap input[type="text"]:focus {
+    border-color: #087fae;
+    outline: 2px solid rgba(8, 127, 174, .25);
+}
+
+.modern-site .nro-chat .nro-chat-nhap button {
+    flex: 0 0 42px;
+    width: 42px;
+    height: 42px;
+    padding: 0;
+    border: 0;
+    border-radius: 50%;
+    background: #087fae;
+    color: #fff;
+}
+
+.modern-site .nro-chat .nro-chat-nhap button:disabled {
+    opacity: .5;
+    cursor: default;
+}
+
+/* Bong bong loi moi canh nut chat (khi khung chua mo).
+   width: max-content -> luon nam 1 hang ngang; chi xuong dong khi cau dai hon be ngang man hinh (max-width).
+   (Khong dat max-content thi khung bi tinh theo be ngang cua .nro-chat = 58px va chu bi bop thanh cot doc.)
+   Hieu ung: bat ra luc hien, sau do nhun nhe lien tuc; nut chat toa vong song de de chu y. */
+.nro-chat .nro-chat-moi {
+    position: absolute;
+    right: 70px;
+    bottom: 8px;
+    display: flex;
+    align-items: center;
+    width: max-content;
+    max-width: calc(100vw - 100px);
+    border: 1px solid #9fd0e6;
+    border-radius: 16px 16px 4px 16px;
+    background: #fff;
+    box-shadow: 0 8px 22px rgba(18, 59, 89, .26);
+    transform-origin: right bottom;
+    animation: nro-chat-moi-hien .5s cubic-bezier(.34, 1.56, .64, 1) both, nro-chat-moi-nhun 2.4s ease-in-out .6s infinite;
+}
+
+.modern-site .nro-chat .nro-chat-moi-chu {
+    padding: 10px 6px 10px 14px;
+    border: 0;
+    background: none;
+    color: #173b52;
+    font-size: 15px !important;
+    font-weight: 700;
+    text-align: left;
+}
+
+.modern-site .nro-chat .nro-chat-moi-dong {
+    flex: 0 0 30px;
+    width: 30px;
+    height: 30px;
+    margin-right: 5px;
+    padding: 0;
+    border: 0;
+    border-radius: 50%;
+    background: none;
+    color: #617c8c;
+}
+
+.modern-site .nro-chat .nro-chat-moi-dong:hover {
+    background: #e4f4fb;
+    color: #155f86;
+}
+
+.modern-site .nro-chat.nro-chat--dang-moi .nro-chat-nut {
+    animation: nro-chat-nut-goi 1.8s ease-out infinite;
+}
+
+@keyframes nro-chat-moi-hien {
+    from {
+        opacity: 0;
+        transform: scale(.55) translateX(14px);
+    }
+
+    to {
+        opacity: 1;
+        transform: none;
+    }
+}
+
+@keyframes nro-chat-moi-nhun {
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-6px);
+    }
+}
+
+@keyframes nro-chat-nut-goi {
+    0% {
+        box-shadow: 0 10px 26px rgba(18, 59, 89, .35), 0 0 0 0 rgba(10, 143, 194, .6);
+    }
+
+    70% {
+        box-shadow: 0 10px 26px rgba(18, 59, 89, .35), 0 0 0 18px rgba(10, 143, 194, 0);
+    }
+
+    100% {
+        box-shadow: 0 10px 26px rgba(18, 59, 89, .35), 0 0 0 0 rgba(10, 143, 194, 0);
+    }
 }
 
 @media (max-width: 520px) {
-  .nro-chat .nro-chat-khung {
-    width: calc(100vw - 20px);
-    height: calc(100vh - 100px);
-  }
+    .modern-site .nro-chat .nro-chat-moi-chu {
+        padding-left: 12px;
+        font-size: 14px !important;
+    }
+
+    .nro-chat .nro-chat-moi {
+        right: 66px;
+        max-width: calc(100vw - 84px);
+    }
+
+    .modern-site .nro-chat .nro-chat-moi-dong {
+        flex-basis: 26px;
+        width: 26px;
+        height: 26px;
+        margin-right: 3px;
+    }
+
+    .nro-chat {
+        right: 12px;
+        bottom: 12px;
+    }
+
+    .nro-chat.nro-chat--mo {
+        right: 0;
+        bottom: 0;
+        left: 0;
+    }
+
+    .nro-chat.nro-chat--mo .nro-chat-khung {
+        width: 100%;
+        max-width: none;
+        height: 100vh;
+        height: 100dvh;
+        max-height: none;
+        margin: 0;
+        border: 0;
+        border-radius: 0;
+    }
+
+    .nro-chat.nro-chat--mo .nro-chat-nut {
+        display: none;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .nro-chat .nro-chat-moi,
+    .modern-site .nro-chat.nro-chat--dang-moi .nro-chat-nut {
+        animation: none;
+    }
+
+    .modern-site .nro-chat .nro-chat-nut {
+        transition: none;
+    }
+}
+
+@media print {
+    .nro-chat {
+        display: none;
+    }
 }

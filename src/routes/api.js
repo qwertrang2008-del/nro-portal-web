@@ -47,6 +47,14 @@ function createApiRouter(store) {
     res.json(store.config);
   });
 
+  router.get('/pages/:id', (req, res) => {
+    const page = store.pages[String(req.params.id || '')];
+    if (!page) {
+      return res.status(404).json({ status: 'error', message: 'Không tìm thấy trang.' });
+    }
+    return res.json(page);
+  });
+
   // ---- Articles (News & Guides) ----
   router.get('/articles', (req, res) => {
     const category = String(req.query.category || 'all').toLowerCase();
@@ -128,7 +136,7 @@ function createApiRouter(store) {
     const comment = {
       id: store.runtime.nextIds.comment++,
       author: user.characterName || user.username,
-      avatar: user.avatar || '/images/avatars/traidat.svg',
+      avatar: user.avatar || '/images/avatar/traidat.png',
       time: 'Vừa xong',
       content
     };
@@ -243,9 +251,9 @@ function createApiRouter(store) {
     }
 
     const avatarMap = {
-      'Trái Đất': '/images/avatars/traidat.svg',
-      'Namếc': '/images/avatars/namec.svg',
-      'Xayda': '/images/avatars/xayda.svg'
+      'Trái Đất': '/images/avatar/traidat.png',
+      'Namếc': '/images/avatar/namec.png',
+      'Xayda': '/images/avatar/xayda.png'
     };
 
     const newUser = {
@@ -347,12 +355,12 @@ function createApiRouter(store) {
       return res.json({
         success: true,
         loi_chao: store.config.chatbot.greeting,
-        goi_y: mapSuggestions(['giftcode-tan-thu', 'tai-iphone', 'san-de-tu', 'choi-tren-web'])
+        goi_y: mapSuggestions([1006, 1007, 1003, 1011])
       });
     }
 
     if (action === 'pick') {
-      const id = String(req.body.id || '');
+      const id = Number(req.body.id);
       const item = store.faq.find((q) => q.id === id);
       if (!item) {
         return res.json({
@@ -363,7 +371,8 @@ function createApiRouter(store) {
       }
       return res.json({
         success: true,
-        loai: 'bai',
+        loai: 'qa',
+        cau_hoi: item.question,
         tra_loi: item.answer,
         nguon: { muc: item.question, tieu_de: item.source.title, url: item.source.url },
         lien_quan: mapSuggestions(item.related),
@@ -407,7 +416,7 @@ function createApiRouter(store) {
         success: true,
         loai: 'goi_y',
         tra_loi: 'Mình chưa hiểu rõ câu hỏi lắm, có phải bạn muốn hỏi một trong các chủ đề dưới đây không?',
-        goi_y: mapSuggestions(['giftcode-tan-thu', 'tai-iphone', 'san-de-tu', 'vps-treo-game']),
+        goi_y: mapSuggestions([1006, 1007, 1003, 1011]),
         log_id: Date.now()
       });
     }

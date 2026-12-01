@@ -1,85 +1,75 @@
 {
   "brand": {
-    "name": "NRO Sky",
-    "shortName": "NRO Sky",
+    "name": "NRO Băng",
+    "shortName": "NRO Băng",
     "tagline": "Khám phá vũ trụ Ngọc Rồng",
-    "description": "Tin tức, Giftcode, bảng xếp hạng và tải game NRO Sky cho Android, PC, iPhone, Java.",
-    "footerDesc": "NRO Sky — cùng bạn khám phá thế giới Ngọc Rồng Online.",
+    "description": "Tin tức, Giftcode, bảng xếp hạng và tải game NRO Băng cho Android, PC, iPhone, Java.",
+    "footerDesc": "NRO Băng — cùng bạn khám phá thế giới Ngọc Rồng Online.",
     "footerQuote": "Chúc bạn có những giờ phút vui vẻ trong vũ trụ Ngọc Rồng.",
-    "copyright": "© 2026 NRO Sky",
-    "welcomeBanner": "📢 Chào mừng đến với máy chủ NRO Sky — Tặng Giftcode Tân Thủ cực khủng! 📢",
+    "copyright": "© 2026 NRO Băng",
+    "welcomeBanner": "📢 Chào mừng đến với máy chủ NRO Băng 📢",
     "ageNotice": "Dành cho người chơi trên 12 tuổi. Chơi quá 180 phút mỗi ngày có thể ảnh hưởng sức khỏe.",
     "themeColor": "#155f86",
-    "logo": "/images/logo.png",
-    "favicon": "/images/favicon.png",
-    "heroImage": "/images/hero-banner.jpg"
+    "logo": "/images/nro-bang.png",
+    "favicon": "/images/icons/favicon-32x32.png",
+    "heroImage": "/images/banner_2.png"
   },
   "hero": {
     "eyebrow": "Chào mừng chiến binh",
     "titleLine1": "Hành trình mới",
     "titleHighlight": "bắt đầu tại đây",
-    "subtitle": "Gia nhập vũ trụ NRO Sky, gặp gỡ bạn bè, săn boss và viết nên hành trình của riêng mình.",
+    "subtitle": "Gia nhập vũ trụ NRO Băng, gặp gỡ bạn bè và viết nên hành trình của riêng mình.",
     "note": "Chơi vui, an toàn và bảo vệ thông tin tài khoản của bạn."
   },
   "links": {
-    "zalo": "https://zalo.me/g/nro-sky-community",
-    "discord": "https://discord.gg/nro-sky-demo",
-    "youtube": "https://www.youtube.com"
+    "zalo": "https://zalo.me/g/d0sj3gexwldridcas2em",
+    "androidDownload": "https://nrobang.xyz/download.php?platform=android",
+    "windowsDownload": "https://nrobang.xyz/download.php?platform=windows",
+    "javaDownload": "https://nrobang.xyz/download.php?platform=java",
+    "iphoneDownload": "https://nrobang.xyz/download.php?platform=iphone"
   },
   "downloads": [
     {
       "id": "android",
       "name": "Android (.apk)",
       "icon": "bi-android2",
-      "version": "v2.4.8",
-      "size": "68.4 MB",
-      "updatedAt": "28/11/2026",
-      "requirements": "Android 8.0 trở lên, RAM 2GB",
-      "notes": "Bản tối ưu FPS cao, tích hợp phím tắt kỹ năng và auto nhặt đồ cơ bản.",
-      "downloadUrl": "#download-android",
-      "fileName": "NRO-Sky-v2.4.8.apk"
+      "version": "267",
+      "fileName": "NRO_Bang_267_478471.apk",
+      "url": "https://nrobang.xyz/download.php?platform=android",
+      "notes": "Phiên bản APK chính thức tối ưu cho Android."
     },
     {
       "id": "windows",
-      "name": "Máy tính (PC)",
+      "name": "Máy tính (.exe)",
       "icon": "bi-windows",
-      "version": "v2.4.8",
-      "size": "84.2 MB",
-      "updatedAt": "28/11/2026",
-      "requirements": "Windows 10/11 (64-bit), .NET Framework 4.8",
-      "notes": "Hỗ trợ đa cửa sổ, tùy chỉnh độ phân giải 1024x600 đến Full HD và phím tắt nhanh.",
-      "downloadUrl": "#download-windows",
-      "fileName": "NRO-Sky-PC-v2.4.8.zip"
+      "version": "267",
+      "fileName": "NROBang.exe",
+      "url": "https://nrobang.xyz/download.php?platform=windows",
+      "notes": "Bản cài đặt dành cho Windows PC."
     },
     {
       "id": "java",
       "name": "Java (.jar)",
       "icon": "bi-phone",
-      "version": "v2.4.1",
-      "size": "4.8 MB",
-      "updatedAt": "20/11/2026",
-      "requirements": "J2ME / Giả lập MicroEmulator hoặc J2ME Loader",
-      "notes": "Phiên bản siêu nhẹ dành cho máy cấu hình thấp hoặc treo nick tiết kiệm RAM.",
-      "downloadUrl": "#download-java",
-      "fileName": "NRO-Sky-v2.4.1.jar"
+      "version": "267",
+      "fileName": "NRO_Bang_267.jar",
+      "url": "https://nrobang.xyz/download.php?platform=java",
+      "notes": "Phiên bản J2ME siêu nhẹ cho điện thoại và giả lập Java."
     },
     {
       "id": "iphone",
-      "name": "iPhone / iPad (.ipa)",
+      "name": "iPhone (.ipa)",
       "icon": "bi-apple",
-      "version": "v2.4.8",
-      "size": "72.0 MB",
-      "updatedAt": "28/11/2026",
-      "requirements": "iOS 14 trở lên (cài qua chứng chỉ hoặc AltStore / Sideloadly)",
-      "notes": "Xem hướng dẫn chi tiết cài đặt chứng chỉ và bật Chế độ nhà phát triển ở trang iPhone.",
-      "downloadUrl": "/iphone",
-      "fileName": "NRO-Sky-v2.4.8.ipa"
+      "version": "267",
+      "fileName": "NROBANG_267.ipa",
+      "url": "https://nrobang.xyz/download.php?platform=iphone",
+      "notes": "Cài đặt qua chứng chỉ iOS (xem hướng dẫn chi tiết ở trang iPhone)."
     }
   ],
   "chatbot": {
-    "title": "Trợ lý NRO Sky",
+    "title": "Trợ lý NRO Băng",
     "subtitle": "Hỏi đáp nhanh về game",
     "invite": "Bạn cần mình hỗ trợ gì không?",
-    "greeting": "Xin chào chiến binh! Mình là trợ lý NRO Sky. Bạn muốn hỏi về tải game, giftcode, săn boss hay tính năng máy chủ?"
+    "greeting": "Chào bạn! Mình là trợ lý của NRO Băng. Bạn cần hỏi gì về game cứ nhắn cho mình nhé."
   }
 }

@@ -1,178 +1,993 @@
 [
   {
-    "id": "top-tri-an",
-    "title": "TOP TRI ÂN SỰ KIỆN",
-    "note": "Kết quả cập nhật liên tục đến 23h59 ngày 02/12/2026.",
+    "id": "ranking-event-0",
+    "title": "TOP TRI ÂN",
+    "note": "Kết quả đã chốt ngày 01/12/2026, phần thưởng đã được trao.",
     "scoreLabel": "Số điểm",
     "scoreShort": "Điểm",
     "entries": [
       {
         "rank": 1,
+        "avatar": "/images/avatar/namec.png",
         "name": "pem500m",
-        "planet": "Namếc",
-        "avatar": "/images/avatars/namec.svg",
         "score": "2,285",
-        "cols": 4,
+        "cols": 5,
         "rewards": [
-          { "name": "Giáp tập luyện cấp 5", "qty": "x1", "icon": "/images/items/giap-tap-luyen.svg" },
-          { "name": "Cuồng nộ", "qty": "x199", "icon": "/images/items/cuong-no.svg" },
-          { "name": "Bổ khí", "qty": "x199", "icon": "/images/items/bo-khi.svg" },
-          { "name": "Bổ huyết", "qty": "x199", "icon": "/images/items/bo-huyet.svg" },
-          { "name": "Giáp Xên", "qty": "x199", "icon": "/images/items/giap-xen.svg" },
-          { "name": "Ẩn danh", "qty": "x199", "icon": "/images/items/an-danh.svg" },
-          { "name": "Bông tai Porata", "qty": "x1", "icon": "/images/items/bong-tai.svg" },
-          { "name": "Thỏi vàng", "qty": "x50,000", "icon": "/images/items/thoi-vang.svg" }
+          {
+            "name": "Giáp tập luyện cấp 5",
+            "icon": "/images/x4/16897.png",
+            "qty": "x1"
+          },
+          {
+            "name": "Cuồng nộ 2",
+            "icon": "/images/x4/10716.png",
+            "qty": "x199"
+          },
+          {
+            "name": "Bổ khí 2",
+            "icon": "/images/x4/10715.png",
+            "qty": "x199"
+          },
+          {
+            "name": "Bổ huyết 2",
+            "icon": "/images/x4/10714.png",
+            "qty": "x199"
+          },
+          {
+            "name": "Giáp Xên bọ hung 2",
+            "icon": "/images/x4/10712.png",
+            "qty": "x199"
+          },
+          {
+            "name": "Ẩn danh 2",
+            "icon": "/images/x4/10717.png",
+            "qty": "x199"
+          },
+          {
+            "name": "Mảnh hồn bông tai",
+            "icon": "/images/x4/8619.png",
+            "qty": "x20,000"
+          },
+          {
+            "name": "Khóa chỉ số bông tai",
+            "icon": "/images/icons/item-missing.png",
+            "qty": "x30"
+          },
+          {
+            "name": "Gõ đầu trẻ",
+            "icon": "/images/x4/11880.png",
+            "qty": "x1"
+          }
         ]
       },
       {
         "rank": 2,
+        "avatar": "/images/avatar/traidat.png",
         "name": "bayker",
-        "planet": "Trái Đất",
-        "avatar": "/images/avatars/traidat.svg",
         "score": "2,277",
         "cols": 4,
         "rewards": [
-          { "name": "Cuồng nộ", "qty": "x199", "icon": "/images/items/cuong-no.svg" },
-          { "name": "Bổ khí", "qty": "x199", "icon": "/images/items/bo-khi.svg" },
-          { "name": "Bổ huyết", "qty": "x199", "icon": "/images/items/bo-huyet.svg" },
-          { "name": "Giáp Xên", "qty": "x199", "icon": "/images/items/giap-xen.svg" },
-          { "name": "Ẩn danh", "qty": "x199", "icon": "/images/items/an-danh.svg" },
-          { "name": "Bông tai Porata", "qty": "x1", "icon": "/images/items/bong-tai.svg" },
-          { "name": "Thỏi vàng", "qty": "x35,000", "icon": "/images/items/thoi-vang.svg" },
-          { "name": "Đá bảo vệ", "qty": "x20", "icon": "/images/items/da-bao-ve.svg" }
+          {
+            "name": "Cuồng nộ 2",
+            "icon": "/images/x4/10716.png",
+            "qty": "x199"
+          },
+          {
+            "name": "Bổ khí 2",
+            "icon": "/images/x4/10715.png",
+            "qty": "x199"
+          },
+          {
+            "name": "Bổ huyết 2",
+            "icon": "/images/x4/10714.png",
+            "qty": "x199"
+          },
+          {
+            "name": "Giáp Xên bọ hung 2",
+            "icon": "/images/x4/10712.png",
+            "qty": "x199"
+          },
+          {
+            "name": "Ẩn danh 2",
+            "icon": "/images/x4/10717.png",
+            "qty": "x199"
+          },
+          {
+            "name": "Mảnh hồn bông tai",
+            "icon": "/images/x4/8619.png",
+            "qty": "x20,000"
+          },
+          {
+            "name": "Khóa chỉ số bông tai",
+            "icon": "/images/icons/item-missing.png",
+            "qty": "x20"
+          },
+          {
+            "name": "Gõ đầu trẻ",
+            "icon": "/images/x4/11880.png",
+            "qty": "x1"
+          }
         ]
       },
       {
         "rank": 3,
+        "avatar": "/images/avatar/namec.png",
         "name": "nms1vip",
-        "planet": "Namếc",
-        "avatar": "/images/avatars/namec.svg",
         "score": "2,253",
         "cols": 4,
         "rewards": [
-          { "name": "Cuồng nộ", "qty": "x99", "icon": "/images/items/cuong-no.svg" },
-          { "name": "Bổ khí", "qty": "x99", "icon": "/images/items/bo-khi.svg" },
-          { "name": "Bổ huyết", "qty": "x99", "icon": "/images/items/bo-huyet.svg" },
-          { "name": "Giáp Xên", "qty": "x99", "icon": "/images/items/giap-xen.svg" },
-          { "name": "Ẩn danh", "qty": "x99", "icon": "/images/items/an-danh.svg" },
-          { "name": "Thỏi vàng", "qty": "x20,000", "icon": "/images/items/thoi-vang.svg" },
-          { "name": "Đá bảo vệ", "qty": "x15", "icon": "/images/items/da-bao-ve.svg" }
+          {
+            "name": "Cuồng nộ 2",
+            "icon": "/images/x4/10716.png",
+            "qty": "x99"
+          },
+          {
+            "name": "Bổ khí 2",
+            "icon": "/images/x4/10715.png",
+            "qty": "x99"
+          },
+          {
+            "name": "Bổ huyết 2",
+            "icon": "/images/x4/10714.png",
+            "qty": "x99"
+          },
+          {
+            "name": "Giáp Xên bọ hung 2",
+            "icon": "/images/x4/10712.png",
+            "qty": "x99"
+          },
+          {
+            "name": "Ẩn danh 2",
+            "icon": "/images/x4/10717.png",
+            "qty": "x99"
+          },
+          {
+            "name": "Mảnh hồn bông tai",
+            "icon": "/images/x4/8619.png",
+            "qty": "x15,000"
+          },
+          {
+            "name": "Khóa chỉ số bông tai",
+            "icon": "/images/icons/item-missing.png",
+            "qty": "x10"
+          },
+          {
+            "name": "Gõ đầu trẻ",
+            "icon": "/images/x4/11880.png",
+            "qty": "x1"
+          }
         ]
       },
       {
         "rank": 4,
+        "avatar": "/images/avatar/namec.png",
         "name": "optimus",
-        "planet": "Namếc",
-        "avatar": "/images/avatars/namec.svg",
         "score": "2,187",
         "cols": 4,
         "rewards": [
-          { "name": "Cuồng nộ", "qty": "x99", "icon": "/images/items/cuong-no.svg" },
-          { "name": "Bổ khí", "qty": "x99", "icon": "/images/items/bo-khi.svg" },
-          { "name": "Bổ huyết", "qty": "x99", "icon": "/images/items/bo-huyet.svg" },
-          { "name": "Thỏi vàng", "qty": "x10,000", "icon": "/images/items/thoi-vang.svg" }
+          {
+            "name": "Cuồng nộ 2",
+            "icon": "/images/x4/10716.png",
+            "qty": "x99"
+          },
+          {
+            "name": "Bổ khí 2",
+            "icon": "/images/x4/10715.png",
+            "qty": "x99"
+          },
+          {
+            "name": "Bổ huyết 2",
+            "icon": "/images/x4/10714.png",
+            "qty": "x99"
+          },
+          {
+            "name": "Giáp Xên bọ hung 2",
+            "icon": "/images/x4/10712.png",
+            "qty": "x99"
+          },
+          {
+            "name": "Ẩn danh 2",
+            "icon": "/images/x4/10717.png",
+            "qty": "x99"
+          },
+          {
+            "name": "Mảnh hồn bông tai",
+            "icon": "/images/x4/8619.png",
+            "qty": "x10,000"
+          },
+          {
+            "name": "Khóa chỉ số bông tai",
+            "icon": "/images/icons/item-missing.png",
+            "qty": "x10"
+          }
         ]
       },
       {
         "rank": 5,
+        "avatar": "/images/avatar/traidat.png",
         "name": "inosuke",
-        "planet": "Trái Đất",
-        "avatar": "/images/avatars/traidat.svg",
         "score": "2,173",
         "cols": 4,
         "rewards": [
-          { "name": "Cuồng nộ", "qty": "x99", "icon": "/images/items/cuong-no.svg" },
-          { "name": "Bổ khí", "qty": "x99", "icon": "/images/items/bo-khi.svg" },
-          { "name": "Bổ huyết", "qty": "x99", "icon": "/images/items/bo-huyet.svg" },
-          { "name": "Thỏi vàng", "qty": "x10,000", "icon": "/images/items/thoi-vang.svg" }
+          {
+            "name": "Cuồng nộ 2",
+            "icon": "/images/x4/10716.png",
+            "qty": "x99"
+          },
+          {
+            "name": "Bổ khí 2",
+            "icon": "/images/x4/10715.png",
+            "qty": "x99"
+          },
+          {
+            "name": "Bổ huyết 2",
+            "icon": "/images/x4/10714.png",
+            "qty": "x99"
+          },
+          {
+            "name": "Giáp Xên bọ hung 2",
+            "icon": "/images/x4/10712.png",
+            "qty": "x99"
+          },
+          {
+            "name": "Ẩn danh 2",
+            "icon": "/images/x4/10717.png",
+            "qty": "x99"
+          },
+          {
+            "name": "Mảnh hồn bông tai",
+            "icon": "/images/x4/8619.png",
+            "qty": "x10,000"
+          },
+          {
+            "name": "Khóa chỉ số bông tai",
+            "icon": "/images/icons/item-missing.png",
+            "qty": "x10"
+          }
         ]
       },
       {
         "rank": 6,
+        "avatar": "/images/avatar/namec.png",
         "name": "enten",
-        "planet": "Xayda",
-        "avatar": "/images/avatars/xayda.svg",
         "score": "2,090",
         "cols": 4,
         "rewards": [
-          { "name": "Cuồng nộ", "qty": "x99", "icon": "/images/items/cuong-no.svg" },
-          { "name": "Bổ khí", "qty": "x99", "icon": "/images/items/bo-khi.svg" },
-          { "name": "Thỏi vàng", "qty": "x8,000", "icon": "/images/items/thoi-vang.svg" },
-          { "name": "Đá bảo vệ", "qty": "x10", "icon": "/images/items/da-bao-ve.svg" }
+          {
+            "name": "Cuồng nộ 2",
+            "icon": "/images/x4/10716.png",
+            "qty": "x99"
+          },
+          {
+            "name": "Bổ khí 2",
+            "icon": "/images/x4/10715.png",
+            "qty": "x99"
+          },
+          {
+            "name": "Bổ huyết 2",
+            "icon": "/images/x4/10714.png",
+            "qty": "x99"
+          },
+          {
+            "name": "Giáp Xên bọ hung 2",
+            "icon": "/images/x4/10712.png",
+            "qty": "x99"
+          },
+          {
+            "name": "Ẩn danh 2",
+            "icon": "/images/x4/10717.png",
+            "qty": "x99"
+          },
+          {
+            "name": "Mảnh hồn bông tai",
+            "icon": "/images/x4/8619.png",
+            "qty": "x10,000"
+          },
+          {
+            "name": "Khóa chỉ số bông tai",
+            "icon": "/images/icons/item-missing.png",
+            "qty": "x10"
+          }
+        ]
+      },
+      {
+        "rank": 7,
+        "avatar": "/images/avatar/traidat.png",
+        "name": "cosyyy123",
+        "score": "1,991",
+        "cols": 4,
+        "rewards": [
+          {
+            "name": "Cuồng nộ 2",
+            "icon": "/images/x4/10716.png",
+            "qty": "x99"
+          },
+          {
+            "name": "Bổ khí 2",
+            "icon": "/images/x4/10715.png",
+            "qty": "x99"
+          },
+          {
+            "name": "Bổ huyết 2",
+            "icon": "/images/x4/10714.png",
+            "qty": "x99"
+          },
+          {
+            "name": "Giáp Xên bọ hung 2",
+            "icon": "/images/x4/10712.png",
+            "qty": "x99"
+          },
+          {
+            "name": "Ẩn danh 2",
+            "icon": "/images/x4/10717.png",
+            "qty": "x99"
+          },
+          {
+            "name": "Mảnh hồn bông tai",
+            "icon": "/images/x4/8619.png",
+            "qty": "x10,000"
+          },
+          {
+            "name": "Khóa chỉ số bông tai",
+            "icon": "/images/icons/item-missing.png",
+            "qty": "x10"
+          }
+        ]
+      },
+      {
+        "rank": 8,
+        "avatar": "/images/avatar/namec.png",
+        "name": "trumtdst",
+        "score": "1,988",
+        "cols": 4,
+        "rewards": [
+          {
+            "name": "Cuồng nộ 2",
+            "icon": "/images/x4/10716.png",
+            "qty": "x99"
+          },
+          {
+            "name": "Bổ khí 2",
+            "icon": "/images/x4/10715.png",
+            "qty": "x99"
+          },
+          {
+            "name": "Bổ huyết 2",
+            "icon": "/images/x4/10714.png",
+            "qty": "x99"
+          },
+          {
+            "name": "Giáp Xên bọ hung 2",
+            "icon": "/images/x4/10712.png",
+            "qty": "x99"
+          },
+          {
+            "name": "Ẩn danh 2",
+            "icon": "/images/x4/10717.png",
+            "qty": "x99"
+          },
+          {
+            "name": "Mảnh hồn bông tai",
+            "icon": "/images/x4/8619.png",
+            "qty": "x10,000"
+          },
+          {
+            "name": "Khóa chỉ số bông tai",
+            "icon": "/images/icons/item-missing.png",
+            "qty": "x10"
+          }
+        ]
+      },
+      {
+        "rank": 9,
+        "avatar": "/images/avatar/traidat.png",
+        "name": "bangchiu",
+        "score": "1,860",
+        "cols": 4,
+        "rewards": [
+          {
+            "name": "Cuồng nộ 2",
+            "icon": "/images/x4/10716.png",
+            "qty": "x99"
+          },
+          {
+            "name": "Bổ khí 2",
+            "icon": "/images/x4/10715.png",
+            "qty": "x99"
+          },
+          {
+            "name": "Bổ huyết 2",
+            "icon": "/images/x4/10714.png",
+            "qty": "x99"
+          },
+          {
+            "name": "Giáp Xên bọ hung 2",
+            "icon": "/images/x4/10712.png",
+            "qty": "x99"
+          },
+          {
+            "name": "Ẩn danh 2",
+            "icon": "/images/x4/10717.png",
+            "qty": "x99"
+          },
+          {
+            "name": "Mảnh hồn bông tai",
+            "icon": "/images/x4/8619.png",
+            "qty": "x10,000"
+          },
+          {
+            "name": "Khóa chỉ số bông tai",
+            "icon": "/images/icons/item-missing.png",
+            "qty": "x10"
+          }
+        ]
+      },
+      {
+        "rank": 10,
+        "avatar": "/images/avatar/namec.png",
+        "name": "daxanhden",
+        "score": "1,858",
+        "cols": 4,
+        "rewards": [
+          {
+            "name": "Cuồng nộ 2",
+            "icon": "/images/x4/10716.png",
+            "qty": "x99"
+          },
+          {
+            "name": "Bổ khí 2",
+            "icon": "/images/x4/10715.png",
+            "qty": "x99"
+          },
+          {
+            "name": "Bổ huyết 2",
+            "icon": "/images/x4/10714.png",
+            "qty": "x99"
+          },
+          {
+            "name": "Giáp Xên bọ hung 2",
+            "icon": "/images/x4/10712.png",
+            "qty": "x99"
+          },
+          {
+            "name": "Ẩn danh 2",
+            "icon": "/images/x4/10717.png",
+            "qty": "x99"
+          },
+          {
+            "name": "Mảnh hồn bông tai",
+            "icon": "/images/x4/8619.png",
+            "qty": "x10,000"
+          },
+          {
+            "name": "Khóa chỉ số bông tai",
+            "icon": "/images/icons/item-missing.png",
+            "qty": "x10"
+          }
         ]
       }
     ]
   },
   {
-    "id": "top-suc-manh",
-    "title": "ĐUA TOP SỨC MẠNH",
-    "note": "Bảng tổng sắp sức mạnh nhân vật toàn máy chủ NRO Sky.",
-    "scoreLabel": "Sức mạnh",
-    "scoreShort": "SM",
+    "id": "ranking-contribution",
+    "title": "ĐUA TOP SENI",
+    "note": "Kết quả đã chốt ngày 16/11/2026, phần thưởng đã được trao.",
+    "scoreLabel": "Số điểm",
+    "scoreShort": "Điểm",
     "entries": [
       {
         "rank": 1,
+        "avatar": "/images/avatar/traidat.png",
         "name": "vegeta",
-        "planet": "Xayda",
-        "avatar": "/images/avatars/xayda.svg",
-        "score": "166.0 Tỷ",
-        "cols": 4,
+        "score": "3,500",
+        "cols": 5,
         "rewards": [
-          { "name": "Cải trang Beerus", "qty": "x1", "icon": "/images/items/cai-trang.svg" },
-          { "name": "Hộp quà VIP", "qty": "x1", "icon": "/images/items/hop-qua.svg" },
-          { "name": "Ngọc Rồng 1 sao", "qty": "x99", "icon": "/images/items/nr-1s.svg" },
-          { "name": "Thỏi vàng", "qty": "x100,000", "icon": "/images/items/thoi-vang.svg" }
+          {
+            "name": "Bổ huyết 2",
+            "icon": "/images/x4/10714.png",
+            "qty": "x299"
+          },
+          {
+            "name": "Cuồng nộ 2",
+            "icon": "/images/x4/10716.png",
+            "qty": "x299"
+          },
+          {
+            "name": "Giáp Xên bọ hung 2",
+            "icon": "/images/x4/10712.png",
+            "qty": "x299"
+          },
+          {
+            "name": "Ẩn danh 2",
+            "icon": "/images/x4/10717.png",
+            "qty": "x299"
+          },
+          {
+            "name": "Bổ khí 2",
+            "icon": "/images/x4/10715.png",
+            "qty": "x299"
+          },
+          {
+            "name": "Hộp set kích hoạt Thần Linh Beerus",
+            "icon": "/images/x4/21901.png",
+            "qty": "x1"
+          },
+          {
+            "name": "Cải trang Beerus hắc ám",
+            "icon": "/images/x4/31611.png",
+            "qty": "x1"
+          },
+          {
+            "name": "Mảnh hồn bông tai",
+            "icon": "/images/x4/8619.png",
+            "qty": "x30,000"
+          },
+          {
+            "name": "Khóa chỉ số bông tai",
+            "icon": "/images/icons/item-missing.png",
+            "qty": "x50"
+          },
+          {
+            "name": "Gõ đầu trẻ",
+            "icon": "/images/x4/11880.png",
+            "qty": "x1"
+          }
         ]
       },
       {
         "rank": 2,
-        "name": "hanhxinhh",
-        "planet": "Namếc",
-        "avatar": "/images/avatars/namec.svg",
-        "score": "154.0 Tỷ",
-        "cols": 4,
+        "avatar": "/images/avatar/namec.png",
+        "name": "5000vnd",
+        "score": "2,510",
+        "cols": 5,
         "rewards": [
-          { "name": "Cải trang Beerus", "qty": "x1", "icon": "/images/items/cai-trang.svg" },
-          { "name": "Ngọc Rồng 2 sao", "qty": "x99", "icon": "/images/items/nr-2s.svg" },
-          { "name": "Thỏi vàng", "qty": "x50,000", "icon": "/images/items/thoi-vang.svg" },
-          { "name": "Đá siêu hóa", "qty": "x99", "icon": "/images/items/da-sieu-hoa.svg" }
+          {
+            "name": "Bổ huyết 2",
+            "icon": "/images/x4/10714.png",
+            "qty": "x299"
+          },
+          {
+            "name": "Cuồng nộ 2",
+            "icon": "/images/x4/10716.png",
+            "qty": "x299"
+          },
+          {
+            "name": "Giáp Xên bọ hung 2",
+            "icon": "/images/x4/10712.png",
+            "qty": "x299"
+          },
+          {
+            "name": "Ẩn danh 2",
+            "icon": "/images/x4/10717.png",
+            "qty": "x299"
+          },
+          {
+            "name": "Bổ khí 2",
+            "icon": "/images/x4/10715.png",
+            "qty": "x299"
+          },
+          {
+            "name": "Hộp 4 món kích hoạt Thần Linh Beerus",
+            "icon": "/images/x4/21901.png",
+            "qty": "x1"
+          },
+          {
+            "name": "Cải trang Beerus hắc ám",
+            "icon": "/images/x4/31611.png",
+            "qty": "x1"
+          },
+          {
+            "name": "Mảnh hồn bông tai",
+            "icon": "/images/x4/8619.png",
+            "qty": "x20,000"
+          },
+          {
+            "name": "Khóa chỉ số bông tai",
+            "icon": "/images/icons/item-missing.png",
+            "qty": "x40"
+          },
+          {
+            "name": "Gõ đầu trẻ",
+            "icon": "/images/x4/11880.png",
+            "qty": "x1"
+          }
         ]
       },
       {
         "rank": 3,
-        "name": "thphus18",
-        "planet": "Trái Đất",
-        "avatar": "/images/avatars/traidat.svg",
-        "score": "100.4 Tỷ",
-        "cols": 4,
+        "avatar": "/images/avatar/traidat.png",
+        "name": "chunpksv7",
+        "score": "2,150",
+        "cols": 5,
         "rewards": [
-          { "name": "Ngọc Rồng 3 sao", "qty": "x99", "icon": "/images/items/nr-3s.svg" },
-          { "name": "Thỏi vàng", "qty": "x30,000", "icon": "/images/items/thoi-vang.svg" },
-          { "name": "Đá pháp sư", "qty": "x99", "icon": "/images/items/da-phap-su.svg" }
+          {
+            "name": "Bổ huyết 2",
+            "icon": "/images/x4/10714.png",
+            "qty": "x299"
+          },
+          {
+            "name": "Cuồng nộ 2",
+            "icon": "/images/x4/10716.png",
+            "qty": "x299"
+          },
+          {
+            "name": "Giáp Xên bọ hung 2",
+            "icon": "/images/x4/10712.png",
+            "qty": "x299"
+          },
+          {
+            "name": "Ẩn danh 2",
+            "icon": "/images/x4/10717.png",
+            "qty": "x299"
+          },
+          {
+            "name": "Bổ khí 2",
+            "icon": "/images/x4/10715.png",
+            "qty": "x299"
+          },
+          {
+            "name": "Cải trang Beerus hắc ám",
+            "icon": "/images/x4/31611.png",
+            "qty": "x1"
+          },
+          {
+            "name": "Mảnh hồn bông tai",
+            "icon": "/images/x4/8619.png",
+            "qty": "x20,000"
+          },
+          {
+            "name": "Khóa chỉ số bông tai",
+            "icon": "/images/icons/item-missing.png",
+            "qty": "x30"
+          },
+          {
+            "name": "Gõ đầu trẻ",
+            "icon": "/images/x4/11880.png",
+            "qty": "x1"
+          }
         ]
       },
       {
         "rank": 4,
+        "avatar": "/images/avatar/namec.png",
         "name": "tigerxanh",
-        "planet": "Namếc",
-        "avatar": "/images/avatars/namec.svg",
-        "score": "88.2 Tỷ",
+        "score": "1,520",
         "cols": 4,
         "rewards": [
-          { "name": "Ngọc Rồng 4 sao", "qty": "x99", "icon": "/images/items/nr-4s.svg" },
-          { "name": "Thỏi vàng", "qty": "x20,000", "icon": "/images/items/thoi-vang.svg" }
+          {
+            "name": "Bổ huyết 2",
+            "icon": "/images/x4/10714.png",
+            "qty": "x199"
+          },
+          {
+            "name": "Cuồng nộ 2",
+            "icon": "/images/x4/10716.png",
+            "qty": "x199"
+          },
+          {
+            "name": "Giáp Xên bọ hung 2",
+            "icon": "/images/x4/10712.png",
+            "qty": "x199"
+          },
+          {
+            "name": "Ẩn danh 2",
+            "icon": "/images/x4/10717.png",
+            "qty": "x199"
+          },
+          {
+            "name": "Bổ khí 2",
+            "icon": "/images/x4/10715.png",
+            "qty": "x199"
+          },
+          {
+            "name": "Cải trang Beerus hắc ám",
+            "icon": "/images/x4/31611.png",
+            "qty": "x1"
+          },
+          {
+            "name": "Mảnh hồn bông tai",
+            "icon": "/images/x4/8619.png",
+            "qty": "x10,000"
+          },
+          {
+            "name": "Khóa chỉ số bông tai",
+            "icon": "/images/icons/item-missing.png",
+            "qty": "x20"
+          }
         ]
       },
       {
         "rank": 5,
-        "name": "chunpksv7",
-        "planet": "Trái Đất",
-        "avatar": "/images/avatars/traidat.svg",
-        "score": "79.5 Tỷ",
+        "avatar": "/images/avatar/namec.png",
+        "name": "sandaalu",
+        "score": "1,400",
         "cols": 4,
         "rewards": [
-          { "name": "Ngọc Rồng 5 sao", "qty": "x99", "icon": "/images/items/nr-5s.svg" },
-          { "name": "Thỏi vàng", "qty": "x15,000", "icon": "/images/items/thoi-vang.svg" }
+          {
+            "name": "Bổ huyết 2",
+            "icon": "/images/x4/10714.png",
+            "qty": "x199"
+          },
+          {
+            "name": "Cuồng nộ 2",
+            "icon": "/images/x4/10716.png",
+            "qty": "x199"
+          },
+          {
+            "name": "Giáp Xên bọ hung 2",
+            "icon": "/images/x4/10712.png",
+            "qty": "x199"
+          },
+          {
+            "name": "Ẩn danh 2",
+            "icon": "/images/x4/10717.png",
+            "qty": "x199"
+          },
+          {
+            "name": "Bổ khí 2",
+            "icon": "/images/x4/10715.png",
+            "qty": "x199"
+          },
+          {
+            "name": "Cải trang Beerus hắc ám",
+            "icon": "/images/x4/31611.png",
+            "qty": "x1"
+          },
+          {
+            "name": "Mảnh hồn bông tai",
+            "icon": "/images/x4/8619.png",
+            "qty": "x10,000"
+          },
+          {
+            "name": "Khóa chỉ số bông tai",
+            "icon": "/images/icons/item-missing.png",
+            "qty": "x20"
+          }
+        ]
+      },
+      {
+        "rank": 6,
+        "avatar": "/images/avatar/traidat.png",
+        "name": "hentai",
+        "score": "1,400",
+        "cols": 4,
+        "rewards": [
+          {
+            "name": "Bổ huyết 2",
+            "icon": "/images/x4/10714.png",
+            "qty": "x199"
+          },
+          {
+            "name": "Cuồng nộ 2",
+            "icon": "/images/x4/10716.png",
+            "qty": "x199"
+          },
+          {
+            "name": "Giáp Xên bọ hung 2",
+            "icon": "/images/x4/10712.png",
+            "qty": "x199"
+          },
+          {
+            "name": "Ẩn danh 2",
+            "icon": "/images/x4/10717.png",
+            "qty": "x199"
+          },
+          {
+            "name": "Bổ khí 2",
+            "icon": "/images/x4/10715.png",
+            "qty": "x199"
+          },
+          {
+            "name": "Cải trang Beerus hắc ám",
+            "icon": "/images/x4/31611.png",
+            "qty": "x1"
+          },
+          {
+            "name": "Mảnh hồn bông tai",
+            "icon": "/images/x4/8619.png",
+            "qty": "x10,000"
+          },
+          {
+            "name": "Khóa chỉ số bông tai",
+            "icon": "/images/icons/item-missing.png",
+            "qty": "x20"
+          }
+        ]
+      },
+      {
+        "rank": 7,
+        "avatar": "/images/avatar/namec.png",
+        "name": "pem500m",
+        "score": "1,150",
+        "cols": 4,
+        "rewards": [
+          {
+            "name": "Bổ huyết 2",
+            "icon": "/images/x4/10714.png",
+            "qty": "x199"
+          },
+          {
+            "name": "Cuồng nộ 2",
+            "icon": "/images/x4/10716.png",
+            "qty": "x199"
+          },
+          {
+            "name": "Giáp Xên bọ hung 2",
+            "icon": "/images/x4/10712.png",
+            "qty": "x199"
+          },
+          {
+            "name": "Ẩn danh 2",
+            "icon": "/images/x4/10717.png",
+            "qty": "x199"
+          },
+          {
+            "name": "Bổ khí 2",
+            "icon": "/images/x4/10715.png",
+            "qty": "x199"
+          },
+          {
+            "name": "Cải trang Beerus hắc ám",
+            "icon": "/images/x4/31611.png",
+            "qty": "x1"
+          },
+          {
+            "name": "Mảnh hồn bông tai",
+            "icon": "/images/x4/8619.png",
+            "qty": "x10,000"
+          },
+          {
+            "name": "Khóa chỉ số bông tai",
+            "icon": "/images/icons/item-missing.png",
+            "qty": "x20"
+          }
+        ]
+      },
+      {
+        "rank": 8,
+        "avatar": "/images/avatar/traidat.png",
+        "name": "chunecon",
+        "score": "1,100",
+        "cols": 4,
+        "rewards": [
+          {
+            "name": "Bổ huyết 2",
+            "icon": "/images/x4/10714.png",
+            "qty": "x199"
+          },
+          {
+            "name": "Cuồng nộ 2",
+            "icon": "/images/x4/10716.png",
+            "qty": "x199"
+          },
+          {
+            "name": "Giáp Xên bọ hung 2",
+            "icon": "/images/x4/10712.png",
+            "qty": "x199"
+          },
+          {
+            "name": "Ẩn danh 2",
+            "icon": "/images/x4/10717.png",
+            "qty": "x199"
+          },
+          {
+            "name": "Bổ khí 2",
+            "icon": "/images/x4/10715.png",
+            "qty": "x199"
+          },
+          {
+            "name": "Cải trang Beerus hắc ám",
+            "icon": "/images/x4/31611.png",
+            "qty": "x1"
+          },
+          {
+            "name": "Mảnh hồn bông tai",
+            "icon": "/images/x4/8619.png",
+            "qty": "x10,000"
+          },
+          {
+            "name": "Khóa chỉ số bông tai",
+            "icon": "/images/icons/item-missing.png",
+            "qty": "x20"
+          }
+        ]
+      },
+      {
+        "rank": 9,
+        "avatar": "/images/avatar/namec.png",
+        "name": "optimus",
+        "score": "1,100",
+        "cols": 4,
+        "rewards": [
+          {
+            "name": "Bổ huyết 2",
+            "icon": "/images/x4/10714.png",
+            "qty": "x199"
+          },
+          {
+            "name": "Cuồng nộ 2",
+            "icon": "/images/x4/10716.png",
+            "qty": "x199"
+          },
+          {
+            "name": "Giáp Xên bọ hung 2",
+            "icon": "/images/x4/10712.png",
+            "qty": "x199"
+          },
+          {
+            "name": "Ẩn danh 2",
+            "icon": "/images/x4/10717.png",
+            "qty": "x199"
+          },
+          {
+            "name": "Bổ khí 2",
+            "icon": "/images/x4/10715.png",
+            "qty": "x199"
+          },
+          {
+            "name": "Cải trang Beerus hắc ám",
+            "icon": "/images/x4/31611.png",
+            "qty": "x1"
+          },
+          {
+            "name": "Mảnh hồn bông tai",
+            "icon": "/images/x4/8619.png",
+            "qty": "x10,000"
+          },
+          {
+            "name": "Khóa chỉ số bông tai",
+            "icon": "/images/icons/item-missing.png",
+            "qty": "x20"
+          }
+        ]
+      },
+      {
+        "rank": 10,
+        "avatar": "/images/avatar/traidat.png",
+        "name": "tthao",
+        "score": "990",
+        "cols": 4,
+        "rewards": [
+          {
+            "name": "Bổ huyết 2",
+            "icon": "/images/x4/10714.png",
+            "qty": "x199"
+          },
+          {
+            "name": "Cuồng nộ 2",
+            "icon": "/images/x4/10716.png",
+            "qty": "x199"
+          },
+          {
+            "name": "Giáp Xên bọ hung 2",
+            "icon": "/images/x4/10712.png",
+            "qty": "x199"
+          },
+          {
+            "name": "Ẩn danh 2",
+            "icon": "/images/x4/10717.png",
+            "qty": "x199"
+          },
+          {
+            "name": "Bổ khí 2",
+            "icon": "/images/x4/10715.png",
+            "qty": "x199"
+          },
+          {
+            "name": "Cải trang Beerus hắc ám",
+            "icon": "/images/x4/31611.png",
+            "qty": "x1"
+          },
+          {
+            "name": "Mảnh hồn bông tai",
+            "icon": "/images/x4/8619.png",
+            "qty": "x10,000"
+          },
+          {
+            "name": "Khóa chỉ số bông tai",
+            "icon": "/images/icons/item-missing.png",
+            "qty": "x20"
+          }
         ]
       }
     ]

@@ -13,7 +13,7 @@
     }
   }
 
-  var STORAGE_KEY = 'nro_sky_static_store_v1';
+  var STORAGE_KEY = 'nro_bang_static_store_v1';
   var cache = {};
 
   function assetUrl(p) {
@@ -50,9 +50,9 @@
           id: 1,
           username: 'chienbinh',
           password: '123456',
-          characterName: 'DragonSky',
+          characterName: 'DragonBang',
           planet: 'Trái Đất',
-          avatar: '/images/avatars/traidat.svg',
+          avatar: '/images/avatar/traidat.png',
           power: '2,450,000,000',
           goldBars: 500,
           gems: 12000,
@@ -62,9 +62,9 @@
           id: 2,
           username: 'admin',
           password: 'admin123',
-          characterName: 'AdminSky',
+          characterName: 'Admin',
           planet: 'Namếc',
-          avatar: '/images/avatars/admin.svg',
+          avatar: '/images/avatar/6101.gif',
           power: '999,999,999,999',
           goldBars: 999999,
           gems: 999999,
@@ -142,6 +142,13 @@
 
     if (pathname === '/api/config') {
       return loadJson('config');
+    }
+
+    if (pathname.indexOf('/api/pages/') === 0) {
+      var pageId = pathname.slice('/api/pages/'.length);
+      var pagesData = await loadJson('pages');
+      if (!pagesData[pageId]) throw new Error('Không tìm thấy trang.');
+      return pagesData[pageId];
     }
 
     if (pathname === '/api/articles') {
@@ -249,7 +256,7 @@
       if (!/^[a-z0-9@.]{5,25}$/.test(rname)) throw new Error('Tài khoản cần 5–25 ký tự (a-z, 0-9, @, .).');
       if (rpass.length < 6) throw new Error('Mật khẩu cần tối thiểu 6 ký tự.');
       if (rt.users.some(function (x) { return x.username === rname; })) throw new Error('Tài khoản này đã tồn tại.');
-      var avMap = { 'Trái Đất': '/images/avatars/traidat.svg', 'Namếc': '/images/avatars/namec.svg', 'Xayda': '/images/avatars/xayda.svg' };
+      var avMap = { 'Trái Đất': '/images/avatar/traidat.png', 'Namếc': '/images/avatar/namec.png', 'Xayda': '/images/avatar/xayda.png' };
       var nu = {
         id: Date.now(), username: rname, password: rpass, characterName: rchar || rname,
         planet: rplanet, avatar: avMap[rplanet], power: '15,000,000', goldBars: 100, gems: 2000, redeemedCodes: []
@@ -309,12 +316,13 @@
           .filter(Boolean).map(function (q) { return { id: q.id, cau_hoi: q.question }; });
       };
       if (body.action === 'hello') {
-        return { success: true, loi_chao: cfg.chatbot.greeting, goi_y: mapSug(['giftcode-tan-thu', 'tai-iphone', 'san-de-tu', 'choi-tren-web']) };
+        return { success: true, loi_chao: cfg.chatbot.greeting, goi_y: mapSug([1006, 1007, 1003, 1011]) };
       }
       if (body.action === 'pick') {
-        var pItem = faq.find(function (q) { return q.id === body.id; });
+        var pid = Number(body.id);
+        var pItem = faq.find(function (q) { return q.id === pid; });
         if (!pItem) return { success: true, loai: 'khong', tra_loi: 'Mình chưa có thông tin mục này.' };
-        return { success: true, loai: 'bai', tra_loi: pItem.answer, nguon: { muc: pItem.question, tieu_de: pItem.source.title, url: pItem.source.url }, lien_quan: mapSug(pItem.related), log_id: Date.now() };
+        return { success: true, loai: 'qa', cau_hoi: pItem.question, tra_loi: pItem.answer, nguon: { muc: pItem.question, tieu_de: pItem.source.title, url: pItem.source.url }, lien_quan: mapSug(pItem.related), log_id: Date.now() };
       }
       if (body.action === 'ask') {
         var qNorm = normalizeText(body.question || '');
@@ -329,9 +337,9 @@
         if (best && bestScore >= 1) {
           return { success: true, loai: 'qa', cau_hoi: best.question, tra_loi: best.answer, nguon: { tieu_de: best.source.title, url: best.source.url }, lien_quan: mapSug(best.related), log_id: Date.now() };
         }
-        return { success: true, loai: 'goi_y', tra_loi: 'Mình chưa hiểu rõ câu hỏi lắm, có phải bạn muốn hỏi một trong các chủ đề dưới đây không?', goi_y: mapSug(['giftcode-tan-thu', 'tai-iphone', 'san-de-tu', 'vps-treo-game']), log_id: Date.now() };
+        return { success: true, loai: 'goi_y', tra_loi: 'Mình chưa hiểu rõ câu hỏi lắm, có phải bạn muốn hỏi một trong các chủ đề dưới đây không?', goi_y: mapSug([1006, 1007, 1003, 1011]), log_id: Date.now() };
       }
-      return { success: true, tra_loi: 'Đã ghi nhận đánh giá!' };
+      return { success: true, tra_loi: 'Đã ghi nhận đánh giá để Admin cải thiện câu trả lời!' };
     }
 
     throw new Error('Không hỗ trợ endpoint: ' + pathname);

@@ -2,7 +2,7 @@
   var root = document.getElementById('nro-chatbot');
   if (!root) return;
 
-  var STORAGE_KEY = 'nro-sky-chat-v1';
+  var STORAGE_KEY = 'nro-bang-chat-v1';
   var state = { open: false, greeted: false, invited: false, messages: [] };
   try {
     var saved = JSON.parse(sessionStorage.getItem(STORAGE_KEY) || 'null');
@@ -30,17 +30,17 @@
 
   var panel = el('section', 'nro-chat-khung');
   panel.setAttribute('role', 'dialog');
-  panel.setAttribute('aria-label', 'Trợ lý hỏi đáp NRO Sky');
+  panel.setAttribute('aria-label', 'Trợ lý hỏi đáp NRO Băng');
   panel.hidden = true;
 
   var head = el('header', 'nro-chat-dau');
   var avatar = el('img');
-  avatar.src = window.NroEnv ? window.NroEnv.assetUrl('/images/logo.png') : '/images/logo.png';
-  avatar.alt = '';
+  avatar.src = window.NroEnv ? window.NroEnv.assetUrl('/images/nro-bang.png') : '/images/nro-bang.png';
+  avatar.alt = 'NRO Băng';
   avatar.width = 36;
   avatar.height = 36;
   var titleBox = el('div', 'nro-chat-ten');
-  var strongTitle = el('strong', '', 'Trợ lý NRO Sky');
+  var strongTitle = el('strong', '', 'Trợ lý NRO Băng');
   var subTitle = el('span', '', 'Hỏi đáp nhanh về game');
   titleBox.appendChild(strongTitle);
   titleBox.appendChild(subTitle);
@@ -105,10 +105,19 @@
     while ((match = regex.exec(text)) !== null) {
       var url = match[0].replace(/[.,;:!?)\]]+$/, '');
       container.appendChild(document.createTextNode(text.slice(lastIndex, match.index)));
-      var a = el('a', '', url.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, ''));
-      a.href = url;
-      a.target = '_blank';
-      a.rel = 'noopener noreferrer';
+      var label = url.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '');
+      var a = el('a', '', label);
+      var localMatch = url.match(/^https?:\/\/nrobang\.xyz(\/[^\s]*)?$/i);
+      if (localMatch && (!localMatch[1] || localMatch[1].indexOf('/download.php') !== 0)) {
+        var routePath = localMatch[1] || '/';
+        a.href = (window.NroEnv && window.NroEnv.isStatic) ? ('#' + routePath) : routePath;
+        a.setAttribute('data-nav', '');
+        a.setAttribute('data-route', routePath);
+      } else {
+        a.href = url;
+        a.target = '_blank';
+        a.rel = 'noopener noreferrer';
+      }
       container.appendChild(a);
       lastIndex = match.index + url.length;
       regex.lastIndex = lastIndex;
@@ -275,7 +284,7 @@
       });
     } catch (_err) {
       state.greeted = false;
-      addMessage({ role: 'bot', text: 'Chào bạn! Bạn cần hỗ trợ gì về NRO Sky?' });
+      addMessage({ role: 'bot', text: 'Chào bạn! Bạn cần hỗ trợ gì về NRO Băng?' });
     }
   }
 

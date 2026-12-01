@@ -40,6 +40,7 @@ function createStore(options = {}) {
   const giftcodes = readJson('data/giftcodes.json');
   const rankings = readJson('data/rankings.json');
   const faq = readJson('data/faq.json');
+  const pages = readJson('data/pages.json');
 
   const persistPath = options.persistPath === undefined
     ? path.join(ROOT_DIR, 'data', 'runtime-store.json')
@@ -53,9 +54,9 @@ function createStore(options = {}) {
         id: 1,
         username: 'chienbinh',
         passwordHash: hashPassword('123456'),
-        characterName: 'DragonSky',
+        characterName: 'DragonBang',
         planet: 'Trái Đất',
-        avatar: '/images/avatars/traidat.svg',
+        avatar: '/images/avatar/traidat.png',
         power: '2,450,000,000',
         goldBars: 500,
         gems: 12000,
@@ -66,9 +67,9 @@ function createStore(options = {}) {
         id: 2,
         username: 'admin',
         passwordHash: hashPassword('admin123'),
-        characterName: 'AdminSky',
+        characterName: 'Admin',
         planet: 'Namếc',
-        avatar: '/images/avatars/admin.svg',
+        avatar: '/images/avatar/6101.gif',
         power: '999,999,999,999',
         goldBars: 999999,
         gems: 999999,
@@ -82,20 +83,20 @@ function createStore(options = {}) {
         id: 1,
         author: 'pem500m',
         category: 'Đề xuất tính năng',
-        title: 'Thêm lịch Boss Thế Giới trực tiếp trên web',
-        content: 'Mong Admin bổ sung đồng hồ đếm ngược Boss ở trang Tin tức để anh em dễ theo dõi giờ săn Boss.',
+        title: 'Thêm đồng hồ đếm ngược Boss Thế Giới',
+        content: 'Mong Admin hiển thị thời gian xuất hiện Boss ở Vũ Trụ 6 và Hành tinh Ngục Tù.',
         status: 'Đã phản hồi',
-        reply: 'Cảm ơn bạn! Team đã đưa vào lộ trình bản cập nhật tuần tới.',
+        reply: 'Cảm ơn bạn! Admin đã ghi nhận cho bản bảo trì sắp tới.',
         createdAt: '2026-11-27T14:20:00+07:00'
       },
       {
         id: 2,
         author: 'bayker',
         category: 'Báo lỗi',
-        title: 'Tối ưu phím tắt bản WebGL trên Chrome',
-        content: 'Khi mở chat trong game đôi lúc nút Space bị cuộn trang web.',
+        title: 'Tối ưu bàn phím ảo bản WebGL trên iOS',
+        content: 'Nút mở bàn phím nhanh giúp chat khi đang xoay ngang tiện hơn nhiều.',
         status: 'Đã xử lý',
-        reply: 'Đã khóa sự kiện cuộn trang khi canvas game đang được focus.',
+        reply: 'Đã cập nhật nút mở bàn phím nhanh ở góc dưới khi chơi toàn màn hình.',
         createdAt: '2026-11-28T09:15:00+07:00'
       }
     ],
@@ -104,7 +105,7 @@ function createStore(options = {}) {
     nextIds: {
       user: 3,
       feedback: 3,
-      comment: 200
+      comment: 400
     }
   };
 
@@ -128,7 +129,7 @@ function createStore(options = {}) {
         };
       }
     } catch (_err) {
-      // Fallback safely to seeded runtime state if file is unreadable
+      // ignore corrupted runtime file
     }
   }
 
@@ -137,7 +138,7 @@ function createStore(options = {}) {
     try {
       fs.writeFileSync(persistPath, JSON.stringify(runtime, null, 2), 'utf8');
     } catch (_err) {
-      // Ignore write failures in read-only test scenarios
+      // ignore read-only test scenarios
     }
   }
 
@@ -192,6 +193,7 @@ function createStore(options = {}) {
     giftcodes,
     rankings,
     faq,
+    pages,
     runtime,
     normalizeText,
     hashPassword,

@@ -24,7 +24,7 @@ copyDir(PUBLIC_DIR, DOCS_DIR);
 fs.mkdirSync(STATIC_DATA_DIR, { recursive: true });
 
 fs.copyFileSync(path.join(ROOT, 'config', 'site.config.json'), path.join(STATIC_DATA_DIR, 'config.json'));
-for (const file of ['articles.json', 'giftcodes.json', 'rankings.json', 'faq.json']) {
+for (const file of ['articles.json', 'giftcodes.json', 'rankings.json', 'faq.json', 'pages.json']) {
   fs.copyFileSync(path.join(ROOT, 'data', file), path.join(STATIC_DATA_DIR, file));
 }
 
